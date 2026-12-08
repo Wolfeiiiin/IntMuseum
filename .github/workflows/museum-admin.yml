@@ -1,0 +1,171 @@
+name: Internet Museum Admin
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "Что сделать с экспонатом"
+        required: true
+        type: choice
+        options: [edit, add, delete]
+      id:
+        description: "ID экспоната (латиница, цифры и дефисы)"
+        required: true
+        type: string
+      category:
+        description: "Категория для нового экспоната"
+        required: false
+        type: choice
+        options: [event, site, tech, company, meme]
+      year:
+        description: "Год (для добавления)"
+        required: false
+        type: string
+      title:
+        description: "Название"
+        required: false
+        type: string
+      description:
+        description: "Краткое описание"
+        required: false
+        type: string
+      fact:
+        description: "Интересный факт"
+        required: false
+        type: string
+      sources:
+        description: "Источники и ссылки"
+        required: false
+        type: string
+      details:
+        description: "Дополнительная информация"
+        required: false
+        type: string
+      image:
+        description: "Имя файла в папке img (необязательно)"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: internet-museum-admin
+  cancel-in-progress: false
+
+jobs:
+  update-and-publish:
+    # Дополнительная проверка: только владелец личного репозитория.
+    if: github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - name: Получить файлы музея
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+
+      - name: Обновить данные экспонатов
+        env:
+          ADMIN_ACTION: ${{ inputs.action }}
+          EXHIBIT_ID: ${{ inputs.id }}
+          CATEGORY: ${{ inputs.category }}
+          YEAR: ${{ inputs.year }}
+          TITLE: ${{ inputs.title }}
+          DESCRIPTION: ${{ inputs.description }}
+          FACT: ${{ inputs.fact }}
+          SOURCES: ${{ inputs.sources }}
+          DETAILS: ${{ inputs.details }}
+          IMAGE: ${{ inputs.image }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          from pathlib import Path
+          path = Path("admin-data.json")
+          data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"edits": {}, "extra": [], "images": {}, "deleted": []}
+          for key, default in (("edits", {}), ("extra", []), ("images", {}), ("deleted", [])):
+              data.setdefault(key, default)
+          action = os.environ["ADMIN_ACTION"]
+          exhibit_id = os.environ["EXHIBIT_ID"].strip()
+          if not re.fullmatch(r"[a-z0-9][a-z0-9-]{1,79}", exhibit_id):
+              raise SystemExit("ID: 2–80 символов, только a-z, 0-9 и дефис.")
+          if action == "delete":
+              data["extra"] = [x for x in data["extra"] if not (isinstance(x, list) and x and x[0] == exhibit_id)]
+              data["edits"].pop(exhibit_id, None)
+              data["images"].pop(exhibit_id, None)
+              if exhibit_id not in data["deleted"]:
+                  data["deleted"].append(exhibit_id)
+          elif action == "edit":
+              data["deleted"] = [x for x in data["deleted"] if x != exhibit_id]
+              edit = data["edits"].setdefault(exhibit_id, {})
+              for key, env_key in (("title","TITLE"),("description","DESCRIPTION"),("fact","FACT"),("extra","DETAILS")):
+                  value = os.environ.get(env_key, "")
+                  if value:
+                      edit[key] = value
+              image = os.environ.get("IMAGE", "").strip()
+              if image:
+                  if "/" in image or "\\" in image or ".." in image:
+                      raise SystemExit("В Image укажи только имя файла из img/.")
+                  data["images"][exhibit_id] = image
+          elif action == "add":
+              if any(isinstance(x, list) and x and x[0] == exhibit_id for x in data["extra"]):
+                  raise SystemExit("Экспонат с таким ID уже добавлен.")
+              category = os.environ.get("CATEGORY", "")
+              if category not in {"event","site","tech","company","meme"}:
+                  raise SystemExit("Выбери категорию.")
+              try:
+                  year = int(os.environ.get("YEAR", ""))
+              except ValueError:
+                  raise SystemExit("Год должен быть числом.")
+              if year < 1940 or year > 2026:
+                  raise SystemExit("Год должен быть от 1940 до 2026.")
+              title = os.environ.get("TITLE", "").strip()
+              description = os.environ.get("DESCRIPTION", "").strip()
+              fact = os.environ.get("FACT", "").strip()
+              if not title or not description or not fact:
+                  raise SystemExit("Для нового экспоната нужны название, описание и факт.")
+              sources = os.environ.get("SOURCES", "").strip() or "Источники требуют дополнения"
+              data["extra"].append([exhibit_id, category, year, title, description, fact, sources])
+              details = os.environ.get("DETAILS", "")
+              if details:
+                  data["edits"][exhibit_id] = {"extra": details}
+              image = os.environ.get("IMAGE", "").strip()
+              if image:
+                  if "/" in image or "\\" in image or ".." in image:
+                      raise SystemExit("В Image укажи только имя файла из img/.")
+                  data["images"][exhibit_id] = image
+              data["deleted"] = [x for x in data["deleted"] if x != exhibit_id]
+          else:
+              raise SystemExit("Неизвестное действие.")
+          path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(f"Данные музея обновлены: {action} / {exhibit_id}")
+          PY
+
+      - name: Сохранить изменения
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add admin-data.json
+          if git diff --cached --quiet; then
+            echo "Изменений нет."
+          else
+            git commit -m "Update Internet Museum exhibit data"
+            git push
+          fi
+
+      - name: Настроить GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Подготовить сайт
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - name: Опубликовать обновлённый музей
+        id: deployment
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages
