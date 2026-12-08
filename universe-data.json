@@ -1,0 +1,462 @@
+{
+  "nodes": [
+    {
+      "id": "arpanet",
+      "title": "ARPANET",
+      "year": 1969,
+      "category": "event",
+      "description": "Одна из первых пакетных компьютерных сетей — важный предшественник современного интернета."
+    },
+    {
+      "id": "tcpip",
+      "title": "TCP/IP",
+      "year": 1983,
+      "category": "tech",
+      "description": "Набор сетевых протоколов, ставший фундаментом взаимодействия сетей."
+    },
+    {
+      "id": "dns",
+      "title": "DNS",
+      "year": 1984,
+      "category": "tech",
+      "description": "Система доменных имён, которая связывает понятные адреса сайтов с сетевыми адресами."
+    },
+    {
+      "id": "www",
+      "title": "World Wide Web",
+      "year": 1989,
+      "category": "tech",
+      "description": "Система связанных документов и ресурсов, предложенная Тимом Бернерсом-Ли."
+    },
+    {
+      "id": "html",
+      "title": "HTML",
+      "year": 1991,
+      "category": "tech",
+      "description": "Язык разметки, с которого началась публикация структурированных веб-страниц."
+    },
+    {
+      "id": "mosaic",
+      "title": "Mosaic",
+      "year": 1993,
+      "category": "site",
+      "description": "Один из браузеров, помогших сделать веб доступнее широкой аудитории."
+    },
+    {
+      "id": "netscape",
+      "title": "Netscape Navigator",
+      "year": 1994,
+      "category": "company",
+      "description": "Браузер и компания, сыгравшие заметную роль в популяризации веба."
+    },
+    {
+      "id": "amazon",
+      "title": "Amazon",
+      "year": 1994,
+      "category": "company",
+      "description": "Компания, начавшаяся как интернет-магазин книг и выросшая в крупную технологическую платформу."
+    },
+    {
+      "id": "ebay",
+      "title": "eBay",
+      "year": 1995,
+      "category": "company",
+      "description": "Онлайн-площадка, популяризировавшая интернет-аукционы и торговлю между пользователями."
+    },
+    {
+      "id": "google",
+      "title": "Google",
+      "year": 1998,
+      "category": "company",
+      "description": "Поисковая система, изменившая способы находить информацию в интернете."
+    },
+    {
+      "id": "wiki",
+      "title": "Wikipedia",
+      "year": 2001,
+      "category": "site",
+      "description": "Свободная онлайн-энциклопедия, создаваемая сообществом авторов."
+    },
+    {
+      "id": "skype",
+      "title": "Skype",
+      "year": 2003,
+      "category": "site",
+      "description": "Сервис интернет-телефонии и видеосвязи, ставший массовым явлением."
+    },
+    {
+      "id": "facebook",
+      "title": "Facebook",
+      "year": 2004,
+      "category": "site",
+      "description": "Социальная сеть, повлиявшая на развитие онлайн-коммуникации."
+    },
+    {
+      "id": "youtube",
+      "title": "YouTube",
+      "year": 2005,
+      "category": "site",
+      "description": "Платформа, изменившая распространение и просмотр пользовательского видео."
+    },
+    {
+      "id": "reddit",
+      "title": "Reddit",
+      "year": 2005,
+      "category": "site",
+      "description": "Платформа тематических сообществ и обсуждений."
+    },
+    {
+      "id": "twitter",
+      "title": "Twitter / X",
+      "year": 2006,
+      "category": "site",
+      "description": "Сервис коротких сообщений, повлиявший на онлайн-новости и публичные дискуссии."
+    },
+    {
+      "id": "iphone",
+      "title": "iPhone",
+      "year": 2007,
+      "category": "event",
+      "description": "Выход iPhone стал одним из символов перехода к мобильному интернету."
+    },
+    {
+      "id": "bitcoin",
+      "title": "Bitcoin",
+      "year": 2009,
+      "category": "tech",
+      "description": "Децентрализованная цифровая система, основанная на блокчейне."
+    },
+    {
+      "id": "instagram",
+      "title": "Instagram",
+      "year": 2010,
+      "category": "site",
+      "description": "Социальная платформа, сделавшая визуальные публикации центральным форматом общения."
+    },
+    {
+      "id": "minecraft",
+      "title": "Minecraft",
+      "year": 2011,
+      "category": "site",
+      "description": "Игра и творческая платформа с огромной культурой пользовательских серверов и видео."
+    },
+    {
+      "id": "dancingbaby",
+      "title": "Dancing Baby",
+      "year": 1996,
+      "category": "meme",
+      "description": "Один из ранних вирусных интернет-феноменов — короткая 3D-анимация танцующего младенца."
+    },
+    {
+      "id": "rickroll",
+      "title": "Rickrolling",
+      "year": 2007,
+      "category": "meme",
+      "description": "Интернет-пранк, в котором пользователя неожиданно направляют к музыкальному клипу."
+    },
+    {
+      "id": "nyan",
+      "title": "Nyan Cat",
+      "year": 2011,
+      "category": "meme",
+      "description": "Вирусная анимация кота, летящего через космос с радужным следом."
+    },
+    {
+      "id": "doge",
+      "title": "Doge",
+      "year": 2013,
+      "category": "meme",
+      "description": "Мем с собакой сиба-ину и характерными короткими фразами."
+    },
+    {
+      "id": "tiktok",
+      "title": "TikTok",
+      "year": 2016,
+      "category": "site",
+      "description": "Платформа коротких видео, сильно повлиявшая на интернет-культуру."
+    },
+    {
+      "id": "discord",
+      "title": "Discord",
+      "year": 2015,
+      "category": "site",
+      "description": "Сервис общения, выросший из игровых сообществ в универсальную платформу."
+    },
+    {
+      "id": "chatgpt",
+      "title": "ChatGPT",
+      "year": 2022,
+      "category": "tech",
+      "description": "Диалоговый ИИ-сервис, сделавший генеративный ИИ заметной частью массового интернета."
+    },
+    {
+      "id": "threads",
+      "title": "Threads",
+      "year": 2023,
+      "category": "site",
+      "description": "Социальная платформа для текстовых публикаций и обсуждений."
+    },
+    {
+      "id": "aiweb",
+      "title": "Генеративный веб",
+      "year": 2024,
+      "category": "event",
+      "description": "Период быстрого распространения генеративных инструментов для текста, изображений, видео и кода."
+    },
+    {
+      "id": "arpanetmail",
+      "title": "Электронная почта",
+      "year": 1971,
+      "category": "tech",
+      "description": "Сетевые сообщения стали одним из первых массовых способов общения через компьютерные сети."
+    },
+    {
+      "id": "memegrumpy",
+      "title": "Grumpy Cat",
+      "year": 2012,
+      "category": "meme",
+      "description": "Мем с недовольной кошкой, ставший одним из символов культуры вирусных изображений."
+    },
+    {
+      "id": "vk",
+      "title": "ВКонтакте",
+      "year": 2006,
+      "category": "company",
+      "description": "Социальная сеть, ставшая одной из крупнейших платформ Рунета."
+    },
+    {
+      "id": "yandex",
+      "title": "Яндекс",
+      "year": 1997,
+      "category": "company",
+      "description": "Российская технологическая компания, известная поиском и широким набором интернет-сервисов."
+    },
+    {
+      "id": "telegram",
+      "title": "Telegram",
+      "year": 2013,
+      "category": "site",
+      "description": "Мессенджер с каналами, группами и ботами, повлиявший на медиасреду."
+    },
+    {
+      "id": "web2",
+      "title": "Web 2.0",
+      "year": 2004,
+      "category": "event",
+      "description": "Переход к интерактивным сервисам, пользовательскому контенту и социальным платформам."
+    },
+    {
+      "id": "cloud",
+      "title": "Облачные вычисления",
+      "year": 2006,
+      "category": "tech",
+      "description": "Модель предоставления вычислительных ресурсов и сервисов через интернет."
+    },
+    {
+      "id": "mobileweb",
+      "title": "Мобильный веб",
+      "year": 2007,
+      "category": "event",
+      "description": "Переход от настольного доступа к постоянному интернету на смартфонах."
+    },
+    {
+      "id": "memepepe",
+      "title": "Pepe the Frog",
+      "year": 2008,
+      "category": "meme",
+      "description": "Персонаж комикса, ставший основой множества интернет-мемов и вариаций."
+    },
+    {
+      "id": "lolcat",
+      "title": "LOLcats",
+      "year": 2005,
+      "category": "meme",
+      "description": "Ранний формат вирусных изображений животных с юмористическими подписями."
+    },
+    {
+      "id": "flash",
+      "title": "Adobe Flash",
+      "year": 1996,
+      "category": "tech",
+      "description": "Технология, повлиявшая на раннюю мультимедийную веб-культуру и браузерные игры."
+    }
+  ],
+  "links": [
+    {
+      "source": "arpanet",
+      "target": "tcpip"
+    },
+    {
+      "source": "arpanet",
+      "target": "arpanetmail"
+    },
+    {
+      "source": "tcpip",
+      "target": "dns"
+    },
+    {
+      "source": "tcpip",
+      "target": "www"
+    },
+    {
+      "source": "www",
+      "target": "html"
+    },
+    {
+      "source": "www",
+      "target": "mosaic"
+    },
+    {
+      "source": "mosaic",
+      "target": "netscape"
+    },
+    {
+      "source": "netscape",
+      "target": "google"
+    },
+    {
+      "source": "www",
+      "target": "amazon"
+    },
+    {
+      "source": "www",
+      "target": "ebay"
+    },
+    {
+      "source": "google",
+      "target": "youtube"
+    },
+    {
+      "source": "google",
+      "target": "wiki"
+    },
+    {
+      "source": "youtube",
+      "target": "rickroll"
+    },
+    {
+      "source": "youtube",
+      "target": "nyan"
+    },
+    {
+      "source": "youtube",
+      "target": "doge"
+    },
+    {
+      "source": "facebook",
+      "target": "instagram"
+    },
+    {
+      "source": "facebook",
+      "target": "twitter"
+    },
+    {
+      "source": "twitter",
+      "target": "reddit"
+    },
+    {
+      "source": "iphone",
+      "target": "mobileweb"
+    },
+    {
+      "source": "iphone",
+      "target": "instagram"
+    },
+    {
+      "source": "mobileweb",
+      "target": "tiktok"
+    },
+    {
+      "source": "mobileweb",
+      "target": "discord"
+    },
+    {
+      "source": "bitcoin",
+      "target": "cloud"
+    },
+    {
+      "source": "chatgpt",
+      "target": "aiweb"
+    },
+    {
+      "source": "tiktok",
+      "target": "aiweb"
+    },
+    {
+      "source": "web2",
+      "target": "youtube"
+    },
+    {
+      "source": "web2",
+      "target": "facebook"
+    },
+    {
+      "source": "web2",
+      "target": "reddit"
+    },
+    {
+      "source": "web2",
+      "target": "twitter"
+    },
+    {
+      "source": "web2",
+      "target": "wiki"
+    },
+    {
+      "source": "vk",
+      "target": "yandex"
+    },
+    {
+      "source": "vk",
+      "target": "telegram"
+    },
+    {
+      "source": "yandex",
+      "target": "dns"
+    },
+    {
+      "source": "dancingbaby",
+      "target": "flash"
+    },
+    {
+      "source": "flash",
+      "target": "lolcat"
+    },
+    {
+      "source": "lolcat",
+      "target": "memepepe"
+    },
+    {
+      "source": "memepepe",
+      "target": "doge"
+    },
+    {
+      "source": "doge",
+      "target": "memegrumpy"
+    },
+    {
+      "source": "memegrumpy",
+      "target": "nyan"
+    },
+    {
+      "source": "youtube",
+      "target": "minecraft"
+    },
+    {
+      "source": "discord",
+      "target": "minecraft"
+    },
+    {
+      "source": "telegram",
+      "target": "vk"
+    },
+    {
+      "source": "chatgpt",
+      "target": "google"
+    },
+    {
+      "source": "amazon",
+      "target": "cloud"
+    }
+  ]
+}
