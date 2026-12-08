@@ -1,0 +1,5339 @@
+{
+  "nodes": [
+    {
+      "id": "arpanet",
+      "title": "Первые узлы ARPANET",
+      "year": 1969,
+      "category": "event",
+      "description": "29 октября 1969 года между UCLA и Стэнфордским исследовательским институтом передано первое сообщение по ARPANET. К концу года работали четыре узла: UCLA, SRI, UC Santa Barbara и Университет Юты.",
+      "image": "img/ARPANET.png"
+    },
+    {
+      "id": "tcpip",
+      "title": "ARPANET переходит на TCP/IP",
+      "year": 1983,
+      "category": "event",
+      "description": "1 января 1983 года ARPANET перешёл на набор протоколов TCP/IP, который позволил объединять разные сети в «сеть сетей».",
+      "image": "img/Xerox_Cerf_и_Kahn.jpg"
+    },
+    {
+      "id": "proposal",
+      "title": "Предложение World Wide Web",
+      "year": 1989,
+      "category": "event",
+      "description": "В марте 1989 года Тим Бернерс-Ли в CERN предложил систему обмена информацией на основе гипертекста; позже она получила имя World Wide Web.",
+      "image": "img/CERN_World_Wide_Web.jpg"
+    },
+    {
+      "id": "www91",
+      "title": "WWW становится публичной",
+      "year": 1991,
+      "category": "event",
+      "description": "В августе 1991 года Бернерс-Ли сообщил о проекте WWW в новостной группе; первым сайтом стал info.cern.ch.",
+      "image": "img/CERN_World_Wide_Web.jpg"
+    },
+    {
+      "id": "mosaic",
+      "title": "Браузер Mosaic",
+      "year": 1993,
+      "category": "event",
+      "description": "Mosaic, созданный в NCSA (Марк Андриссен и Эрик Бина), сделал веб понятным обычным людям: изображения показывались прямо в тексте страницы.",
+      "image": "img/NCSA_Mosaic.webp"
+    },
+    {
+      "id": "w3c",
+      "title": "Основан W3C",
+      "year": 1994,
+      "category": "event",
+      "description": "В октябре 1994 года Тим Бернерс-Ли основал Консорциум Всемирной паутины (W3C) для развития открытых веб-стандартов.",
+      "image": null
+    },
+    {
+      "id": "googlefound",
+      "title": "Основание Google",
+      "year": 1998,
+      "category": "event",
+      "description": "4 сентября 1998 года Ларри Пейдж и Сергей Брин основали Google; поиск опирался на алгоритм PageRank.",
+      "image": "img/Google.jpg"
+    },
+    {
+      "id": "fb",
+      "title": "Запуск Facebook*",
+      "year": 2004,
+      "category": "event",
+      "description": "4 февраля 2004 года Марк Цукерберг запустил The Facebook* для студентов Гарварда; затем сеть открылась другим вузам.",
+      "image": "img/Facebook_Meta.jpg"
+    },
+    {
+      "id": "yt",
+      "title": "Первое видео на YouTube",
+      "year": 2005,
+      "category": "event",
+      "description": "23 апреля 2005 года сооснователь Джавед Карим загрузил 19-секундный ролик «Me at the zoo».",
+      "image": "img/YouTube.jpg"
+    },
+    {
+      "id": "iphone",
+      "title": "Выход iPhone",
+      "year": 2007,
+      "category": "event",
+      "description": "9 января 2007 года Стив Джобс представил iPhone; в продажу он поступил 29 июня 2007 года.",
+      "image": "img/Apple.png"
+    },
+    {
+      "id": "chatgpt",
+      "title": "ChatGPT и эпоха генеративного ИИ",
+      "year": 2022,
+      "category": "event",
+      "description": "30 ноября 2022 года OpenAI открыла для публики ChatGPT; диалоговые ИИ-интерфейсы затем появились в поиске, браузерах и сервисах.",
+      "image": "img/ChatGPT_OpenAI.jpg"
+    },
+    {
+      "id": "cern",
+      "title": "Первый сайт: info.cern.ch",
+      "year": 1991,
+      "category": "site",
+      "description": "Страница проекта World Wide Web: простой гипертекст с описанием проекта. CERN поддерживает восстановленную копию на историческом адресе.",
+      "image": "img/Первый_сайт_info.cern.ch.png"
+    },
+    {
+      "id": "spacejam",
+      "title": "Space Jam",
+      "year": 1996,
+      "category": "site",
+      "description": "Промосайт фильма в стиле раннего веба: фоновые картинки, таблицы и графическое меню.",
+      "image": "img/Space_Jam.png"
+    },
+    {
+      "id": "geocities",
+      "title": "GeoCities",
+      "year": 1994,
+      "category": "site",
+      "description": "Платформа бесплатных домашних страниц: пользователи «селились» в тематических «районах». В 1999 году её купила Yahoo.",
+      "image": "img/GeoCities.png"
+    },
+    {
+      "id": "yahoo",
+      "title": "Ранний Yahoo!",
+      "year": 1994,
+      "category": "site",
+      "description": "Каталог Джерри Янга и Дэвида Фило, начинавшийся как «Jerry and David’s Guide to the World Wide Web», стал одним из первых крупных порталов.",
+      "image": "img/Ранний_Yahoo!.png"
+    },
+    {
+      "id": "googlehome",
+      "title": "Ранний Google",
+      "year": 1998,
+      "category": "site",
+      "description": "Минималистичная страница с логотипом и полем поиска выделялась на фоне перегруженных порталов.",
+      "image": "img/Ранний_Google.png"
+    },
+    {
+      "id": "myspace",
+      "title": "MySpace",
+      "year": 2003,
+      "category": "site",
+      "description": "Соцсеть 2003 года позволяла оформлять профиль через HTML и CSS и добавлять музыку.",
+      "image": "img/MySpace.png"
+    },
+    {
+      "id": "flash",
+      "title": "Adobe Flash",
+      "year": 1996,
+      "category": "tech",
+      "description": "Технология анимации и интерактива: от FutureSplash к Macromedia и Adobe. Служила для игр, баннеров и видеоплееров.",
+      "image": "img/Adobe_Flash.png"
+    },
+    {
+      "id": "ie",
+      "title": "Internet Explorer",
+      "year": 1995,
+      "category": "tech",
+      "description": "Браузер Microsoft, ставший главным в 2000-х за счёт поставки вместе с Windows.",
+      "image": "img/Internet_Explorer.jpg"
+    },
+    {
+      "id": "netscape",
+      "title": "Netscape Navigator",
+      "year": 1994,
+      "category": "tech",
+      "description": "Первый массовый коммерческий браузер; в нём появился JavaScript. В 1998 году код открыли — так начался проект Mozilla.",
+      "image": "img/Netscape_Navigator.png"
+    },
+    {
+      "id": "icq",
+      "title": "ICQ",
+      "year": 1996,
+      "category": "tech",
+      "description": "Один из первых массовых интернет-пейджеров, разработан Mirabilis; для многих — первый мессенджер.",
+      "image": "img/ICQ.jpg"
+    },
+    {
+      "id": "dialup",
+      "title": "Dial-up",
+      "year": 1990,
+      "category": "tech",
+      "description": "Подключение через телефонную линию и модем; широко распространилось в 1990-х. Год условный.",
+      "image": "img/Dial_up.jpg"
+    },
+    {
+      "id": "webrings",
+      "title": "Веб-кольца и гостевые книги",
+      "year": 1995,
+      "category": "tech",
+      "description": "Кольцо объединяло сайты одной темы в цикл ссылок, гостевая книга позволяла оставлять записи. Годы приблизительные.",
+      "image": "img/Веб_кольца_и_гостевые_книги.webp"
+    },
+    {
+      "id": "intel",
+      "title": "Intel",
+      "year": 1968,
+      "category": "company",
+      "description": "Компания основана в 1968 году; в 1971 выпустила микропроцессор 4004.",
+      "image": "img/Intel.png"
+    },
+    {
+      "id": "arpanet-bbn",
+      "title": "ARPANET и BBN",
+      "year": 1969,
+      "category": "company",
+      "description": "Исследовательская сеть ARPA; BBN разработала IMP — узлы коммутации пакетов.",
+      "image": "img/ARPANET.png"
+    },
+    {
+      "id": "xerox-parc",
+      "title": "Xerox PARC",
+      "year": 1970,
+      "category": "company",
+      "description": "Исследовательский центр Xerox PARC начал работу над перспективными компьютерными технологиями.",
+      "image": "img/Xerox_PARC.jpg"
+    },
+    {
+      "id": "tcp-ip-cerf-kahn",
+      "title": "TCP/IP — Cerf и Kahn",
+      "year": 1973,
+      "category": "company",
+      "description": "Винтон Серф и Роберт Кан разработали архитектуру межсетевых протоколов TCP/IP.",
+      "image": "img/Xerox_Cerf_и_Kahn.jpg"
+    },
+    {
+      "id": "microsoft",
+      "title": "Microsoft",
+      "year": 1975,
+      "category": "company",
+      "description": "Основана Биллом Гейтсом и Полом Алленом как разработчик ПО для микрокомпьютеров.",
+      "image": "img/Microsoft.jpg"
+    },
+    {
+      "id": "apple",
+      "title": "Apple",
+      "year": 1976,
+      "category": "company",
+      "description": "Основана Стивом Джобсом, Стивом Возняком и Рональдом Уэйном.",
+      "image": "img/Apple.png"
+    },
+    {
+      "id": "3com",
+      "title": "3Com",
+      "year": 1979,
+      "category": "company",
+      "description": "Роберт Меткалф основал компанию для развития Ethernet и сетевого оборудования.",
+      "image": "img/3Com.webp"
+    },
+    {
+      "id": "adobe",
+      "title": "Adobe",
+      "year": 1982,
+      "category": "company",
+      "description": "Компания основана для разработки технологий цифровой типографики и графики.",
+      "image": "img/Adobe.webp"
+    },
+    {
+      "id": "dns",
+      "title": "DNS",
+      "year": 1983,
+      "category": "company",
+      "description": "Пол Мокапетрис разработал систему доменных имён, чтобы заменить неудобные списки сетевых адресов.",
+      "image": "img/DNS.png"
+    },
+    {
+      "id": "gnu-free-software-foundation",
+      "title": "GNU и Free Software Foundation",
+      "year": 1983,
+      "category": "company",
+      "description": "Ричард Столлман объявил проект GNU в 1983 году; FSF основана в 1985-м.",
+      "image": "img/GNU.png"
+    },
+    {
+      "id": "cisco-systems",
+      "title": "Cisco Systems",
+      "year": 1984,
+      "category": "company",
+      "description": "Основана исследователями Стэнфорда; специализировалась на маршрутизаторах.",
+      "image": "img/Cisco_Systems.jpg"
+    },
+    {
+      "id": "aol",
+      "title": "AOL",
+      "year": 1985,
+      "category": "company",
+      "description": "America Online выросла из онлайн-сервисов для домашних пользователей.",
+      "image": "img/AOL.png"
+    },
+    {
+      "id": "ietf",
+      "title": "IETF",
+      "year": 1986,
+      "category": "company",
+      "description": "Инженерная группа IETF сформировалась для развития открытых интернет-стандартов.",
+      "image": "img/IETF.png"
+    },
+    {
+      "id": "nsfnet",
+      "title": "NSFNET",
+      "year": 1986,
+      "category": "company",
+      "description": "Национальный научный фонд США запустил сеть для соединения суперкомпьютерных центров и университетов.",
+      "image": "img/NSFNET.png"
+    },
+    {
+      "id": "cern-world-wide-web",
+      "title": "CERN и World Wide Web",
+      "year": 1989,
+      "category": "company",
+      "description": "Тим Бернерс-Ли предложил систему гипертекстовых документов, URL, HTTP и HTML в CERN.",
+      "image": "img/CERN_World_Wide_Web.jpg"
+    },
+    {
+      "id": "ncsa-mosaic",
+      "title": "NCSA Mosaic",
+      "year": 1993,
+      "category": "company",
+      "description": "Графический браузер, созданный в National Center for Supercomputing Applications.",
+      "image": "img/NCSA_Mosaic.webp"
+    },
+    {
+      "id": "nvidia-cuda",
+      "title": "NVIDIA и CUDA",
+      "year": 1993,
+      "category": "company",
+      "description": "NVIDIA основана для разработки графических процессоров; CUDA открыла GPU для широкого круга параллельных вычислений.",
+      "image": "img/NVIDIA_CUDA.jpg"
+    },
+    {
+      "id": "amazon",
+      "title": "Amazon",
+      "year": 1994,
+      "category": "company",
+      "description": "Джефф Безос основал интернет-магазин книг, позднее расширившийся в маркетплейс.",
+      "image": "img/Amazon.jpg"
+    },
+    {
+      "id": "netscape-2",
+      "title": "Netscape",
+      "year": 1994,
+      "category": "company",
+      "description": "Компания создана участниками команды Mosaic; браузер Navigator стал одним из лидеров раннего веба.",
+      "image": "img/Netscape.jpg"
+    },
+    {
+      "id": "yahoo-2",
+      "title": "Yahoo!",
+      "year": 1994,
+      "category": "company",
+      "description": "Джерри Янг и Дэвид Фило создали каталог сайтов, первоначально называвшийся Jerry and David's Guide.",
+      "image": "img/Yahoo!.jpg"
+    },
+    {
+      "id": "ebay",
+      "title": "eBay",
+      "year": 1995,
+      "category": "company",
+      "description": "Пьер Омидьяр запустил AuctionWeb, позднее ставший eBay.",
+      "image": "img/Ebay.png"
+    },
+    {
+      "id": "java-sun-microsystems",
+      "title": "Java и Sun Microsystems",
+      "year": 1995,
+      "category": "company",
+      "description": "Sun Microsystems представила язык Java и платформу переносимого ПО.",
+      "image": "img/Java.png"
+    },
+    {
+      "id": "google",
+      "title": "Google",
+      "year": 1998,
+      "category": "company",
+      "description": "Ларри Пейдж и Сергей Брин основали компанию на основе поисковой системы PageRank.",
+      "image": "img/Google.jpeg"
+    },
+    {
+      "id": "icann",
+      "title": "ICANN",
+      "year": 1998,
+      "category": "company",
+      "description": "Создана для координации системы доменных имён и уникальных идентификаторов интернета.",
+      "image": "img/ICANN.webp"
+    },
+    {
+      "id": "paypal",
+      "title": "PayPal",
+      "year": 1998,
+      "category": "company",
+      "description": "Возникла из Confinity и X.com; развивала электронные платежи.",
+      "image": "img/PayPal.webp"
+    },
+    {
+      "id": "blogger-pyra-labs",
+      "title": "Blogger / Pyra Labs",
+      "year": 1999,
+      "category": "company",
+      "description": "Pyra Labs запустила сервис Blogger для простой публикации личных сайтов и дневников.",
+      "image": "img/Pyra_Labs.webp"
+    },
+    {
+      "id": "napster",
+      "title": "Napster",
+      "year": 1999,
+      "category": "company",
+      "description": "Шон Фэннинг и Шон Паркер запустили сервис обмена музыкальными файлами между пользователями.",
+      "image": "img/Napster.png"
+    },
+    {
+      "id": "salesforce",
+      "title": "Salesforce",
+      "year": 1999,
+      "category": "company",
+      "description": "Основана с идеей предоставлять корпоративное ПО через интернет по подписке.",
+      "image": "img/salesforce.png"
+    },
+    {
+      "id": "bittorrent",
+      "title": "BitTorrent",
+      "year": 2001,
+      "category": "company",
+      "description": "Брэм Коэн разработал протокол распределённой передачи больших файлов.",
+      "image": "img/BitTorrent.png"
+    },
+    {
+      "id": "wikipedia-wikimedia",
+      "title": "Wikipedia / Wikimedia",
+      "year": 2001,
+      "category": "company",
+      "description": "Джимми Уэйлс и Ларри Сэнгер запустили свободную энциклопедию, редактируемую сообществом.",
+      "image": "img/Wikimedia.png"
+    },
+    {
+      "id": "mozilla-foundation-firefox",
+      "title": "Mozilla Foundation / Firefox",
+      "year": 2003,
+      "category": "company",
+      "description": "Фонд создан для поддержки открытого веба и браузерных технологий проекта Mozilla.",
+      "image": "img/FireFox.png"
+    },
+    {
+      "id": "skype",
+      "title": "Skype",
+      "year": 2003,
+      "category": "company",
+      "description": "Компания разработала программу голосовой связи через интернет.",
+      "image": "img/Skype.jpeg"
+    },
+    {
+      "id": "facebook-meta",
+      "title": "Facebook* / Meta*",
+      "year": 2004,
+      "category": "company",
+      "description": "Facebook* запустился как социальная сеть для студентов Гарварда, затем открылся широкой аудитории.",
+      "image": "img/Facebook_Meta.jpg"
+    },
+    {
+      "id": "reddit",
+      "title": "Reddit",
+      "year": 2005,
+      "category": "company",
+      "description": "Стив Хаффман и Алексис Оганян запустили сайт для публикации ссылок и обсуждений.",
+      "image": "img/reddit.webp"
+    },
+    {
+      "id": "youtube",
+      "title": "YouTube",
+      "year": 2005,
+      "category": "company",
+      "description": "Основан Чадом Хёрли, Стивом Ченом и Джаведом Каримом как простой сервис загрузки и просмотра видео.",
+      "image": "img/YouTube.jpg"
+    },
+    {
+      "id": "aws",
+      "title": "AWS",
+      "year": 2006,
+      "category": "company",
+      "description": "Amazon запустила коммерческие облачные сервисы, включая S3 и EC2.",
+      "image": "img/AWS.png"
+    },
+    {
+      "id": "spotify",
+      "title": "Spotify",
+      "year": 2006,
+      "category": "company",
+      "description": "Шведская компания основана Даниэлем Эком и Мартином Лорентсоном; сервис запустился в 2008 году.",
+      "image": "img/Spotify.png"
+    },
+    {
+      "id": "twitter-x",
+      "title": "Twitter / X",
+      "year": 2006,
+      "category": "company",
+      "description": "Микроблогинговый сервис создан командой Odeo; первые сообщения появились в марте 2006 года.",
+      "image": "img/X.jpg"
+    },
+    {
+      "id": "android-google",
+      "title": "Android / Google",
+      "year": 2008,
+      "category": "company",
+      "description": "Первая коммерческая версия Android вышла на HTC Dream; Google приобрела Android Inc. в 2005 году.",
+      "image": "img/Android.webp"
+    },
+    {
+      "id": "apple-app-store",
+      "title": "Apple App Store",
+      "year": 2008,
+      "category": "company",
+      "description": "Apple открыла App Store для сторонних приложений на iPhone и iPod touch.",
+      "image": "img/App_store.jpg"
+    },
+    {
+      "id": "github",
+      "title": "GitHub",
+      "year": 2008,
+      "category": "company",
+      "description": "Платформа размещения кода на основе Git запущена для совместной разработки.",
+      "image": "img/GitHub.webp"
+    },
+    {
+      "id": "google-chrome",
+      "title": "Google Chrome",
+      "year": 2008,
+      "category": "company",
+      "description": "Google выпустила браузер Chrome с движком V8 и многопроцессной архитектурой.",
+      "image": "img/Chrome.png"
+    },
+    {
+      "id": "cloudflare",
+      "title": "Cloudflare",
+      "year": 2009,
+      "category": "company",
+      "description": "Компания основана для ускорения и защиты веб-сайтов.",
+      "image": "img/CloudFlare.png"
+    },
+    {
+      "id": "whatsapp",
+      "title": "WhatsApp",
+      "year": 2009,
+      "category": "company",
+      "description": "Ян Кум и Брайан Эктон создали приложение статусов, которое стало мессенджером.",
+      "image": "img/Whatsapp.jpg"
+    },
+    {
+      "id": "instagram",
+      "title": "Instagram*",
+      "year": 2010,
+      "category": "company",
+      "description": "Кевин Систром и Майк Кригер запустили мобильное приложение для публикации фотографий.",
+      "image": "img/Instagram.jpg"
+    },
+    {
+      "id": "microsoft-azure",
+      "title": "Microsoft Azure",
+      "year": 2010,
+      "category": "company",
+      "description": "Облачная платформа Microsoft начала коммерческую работу как Windows Azure.",
+      "image": "img/Azure.webp"
+    },
+    {
+      "id": "pinterest",
+      "title": "Pinterest",
+      "year": 2010,
+      "category": "company",
+      "description": "Сервис виртуальных досок для сохранения и организации изображений и ссылок.",
+      "image": "img/Pinterest.jpg"
+    },
+    {
+      "id": "stripe",
+      "title": "Stripe",
+      "year": 2010,
+      "category": "company",
+      "description": "Создана для упрощения приёма онлайн-платежей разработчиками и интернет-бизнесом.",
+      "image": "img/Stripe.jpeg"
+    },
+    {
+      "id": "snapchat",
+      "title": "Snapchat",
+      "year": 2011,
+      "category": "company",
+      "description": "Приложение запустилось как сервис отправки исчезающих фотографий.",
+      "image": "img/Snapchat.png"
+    },
+    {
+      "id": "twitch",
+      "title": "Twitch",
+      "year": 2011,
+      "category": "company",
+      "description": "Платформа выросла из Justin.tv и сосредоточилась на прямых трансляциях видеоигр.",
+      "image": "img/twitch.jpg"
+    },
+    {
+      "id": "zoom",
+      "title": "Zoom",
+      "year": 2011,
+      "category": "company",
+      "description": "Эрик Юань основал компанию; сервис видеоконференций запущен в 2013 году.",
+      "image": "img/Zoom.jpg"
+    },
+    {
+      "id": "docker",
+      "title": "Docker",
+      "year": 2013,
+      "category": "company",
+      "description": "Компания dotCloud открыла технологию контейнеров Docker как отдельный проект.",
+      "image": "img/Docker.jpg"
+    },
+    {
+      "id": "slack",
+      "title": "Slack",
+      "year": 2013,
+      "category": "company",
+      "description": "Команда Стюарта Баттерфилда создала корпоративный мессенджер на основе внутренних инструментов разработки игры.",
+      "image": "img/Slack.png"
+    },
+    {
+      "id": "telegram",
+      "title": "Telegram",
+      "year": 2013,
+      "category": "company",
+      "description": "Мессенджер создан Павлом и Николаем Дуровыми.",
+      "image": "img/Telegram.png"
+    },
+    {
+      "id": "kubernetes",
+      "title": "Kubernetes",
+      "year": 2014,
+      "category": "company",
+      "description": "Google представила открытый проект управления контейнеризированными приложениями; истоки — внутренние системы Google.",
+      "image": "img/Kubernetes.png"
+    },
+    {
+      "id": "discord",
+      "title": "Discord",
+      "year": 2015,
+      "category": "company",
+      "description": "Платформа создана для голосового и текстового общения игровых сообществ.",
+      "image": "img/Discord.webp"
+    },
+    {
+      "id": "let-s-encrypt",
+      "title": "Let's Encrypt",
+      "year": 2015,
+      "category": "company",
+      "description": "Некоммерческий центр сертификации начал предоставлять бесплатные TLS-сертификаты с автоматизированной выдачей.",
+      "image": "img/Lets_Encrypt.jpg"
+    },
+    {
+      "id": "openai",
+      "title": "OpenAI",
+      "year": 2015,
+      "category": "company",
+      "description": "Создана как исследовательская организация, занимающаяся развитием искусственного интеллекта.",
+      "image": "img/OpenAI.jpeg"
+    },
+    {
+      "id": "mastodon",
+      "title": "Mastodon",
+      "year": 2016,
+      "category": "company",
+      "description": "Эйген Рохко запустил децентрализованную социальную сеть с открытым исходным кодом.",
+      "image": "img/Mastodon.png"
+    },
+    {
+      "id": "tiktok-bytedance",
+      "title": "TikTok / ByteDance",
+      "year": 2016,
+      "category": "company",
+      "description": "ByteDance запустила Douyin в Китае в 2016 году и международный TikTok в 2017-м; Musical.ly объединили с ним в 2018 году.",
+      "image": "img/TikTok_ByteDance.jpg"
+    },
+    {
+      "id": "signal-foundation",
+      "title": "Signal Foundation",
+      "year": 2018,
+      "category": "company",
+      "description": "Фонд создан для поддержки некоммерческой разработки защищённых коммуникаций; приложение выросло из TextSecure и RedPhone.",
+      "image": "img/Signal_Foundation.png"
+    },
+    {
+      "id": "starlink-spacex",
+      "title": "Starlink / SpaceX",
+      "year": 2019,
+      "category": "company",
+      "description": "SpaceX начала развёртывание группировки низкоорбитальных спутников для широкополосного доступа.",
+      "image": "img/Starlink_SpaceX.webp"
+    },
+    {
+      "id": "anthropic",
+      "title": "Anthropic",
+      "year": 2021,
+      "category": "company",
+      "description": "Создана исследователями и инженерами в области ИИ для разработки надёжных и управляемых систем.",
+      "image": "img/Anthropic.jpeg"
+    },
+    {
+      "id": "perplexity-ai",
+      "title": "Perplexity AI",
+      "year": 2022,
+      "category": "company",
+      "description": "Компания разработала поисковый интерфейс на базе генеративного ИИ с ответами и ссылками на источники.",
+      "image": "img/Perplexity_AI.webp"
+    },
+    {
+      "id": "bluesky",
+      "title": "Bluesky",
+      "year": 2023,
+      "category": "company",
+      "description": "Проект вырос из исследования децентрализованных соцсетей; отдельная компания создана в 2021 году.",
+      "image": "img/Bluesky.webp"
+    },
+    {
+      "id": "deepseek",
+      "title": "DeepSeek",
+      "year": 2023,
+      "category": "company",
+      "description": "Китайская компания и исследовательская команда развивали модели ИИ; международное внимание выросло после выпуска моделей рассуждения в 2025 году.",
+      "image": "img/DeepSeek.png"
+    },
+    {
+      "id": "mistral-ai",
+      "title": "Mistral AI",
+      "year": 2023,
+      "category": "company",
+      "description": "Европейская компания основана для разработки эффективных языковых моделей и AI-продуктов.",
+      "image": "img/Mistral_AI.webp"
+    },
+    {
+      "id": "threads-meta",
+      "title": "Threads* / Meta*",
+      "year": 2023,
+      "category": "company",
+      "description": "Meta* запустила Threads* как текстовую соцсеть, связанную с Instagram*.",
+      "image": "img/Threads_Meta.webp"
+    },
+    {
+      "id": "kilroy-was-here",
+      "title": "Kilroy Was Here",
+      "year": 1940,
+      "category": "meme",
+      "description": "Граффити с человечком, выглядывающим из-за стены; доинтернетный пример повторяемого культурного образа.",
+      "image": "img/Kilroy_Was_Here.jpeg"
+    },
+    {
+      "id": "godwin-s-law",
+      "title": "Godwin's Law",
+      "year": 1990,
+      "category": "meme",
+      "description": "Шутливое наблюдение Майка Годвина о сравнении участников длинных сетевых споров с нацистами.",
+      "image": null
+    },
+    {
+      "id": "dancing-baby",
+      "title": "Dancing Baby",
+      "year": 1996,
+      "category": "meme",
+      "description": "3D-анимация Майкла Джирарда и Роберта Лурье, созданная как демонстрация программного обеспечения.",
+      "image": "img/Dancing_Baby.gif"
+    },
+    {
+      "id": "bert-is-evil",
+      "title": "Bert is Evil",
+      "year": 1998,
+      "category": "meme",
+      "description": "Фотомонтажи, помещавшие персонажа Берта из «Улицы Сезам» рядом с историческими фигурами.",
+      "image": "img/Bert_is_Evil.jpeg"
+    },
+    {
+      "id": "hamster-dance",
+      "title": "Hamster Dance",
+      "year": 1998,
+      "category": "meme",
+      "description": "Веб-страница Дейрдре ЛаКарте с повторяющимися изображениями хомяков и ускоренной музыкой.",
+      "image": "img/Hamster_Dance.png"
+    },
+    {
+      "id": "all-your-base-are-belong-to-us",
+      "title": "All Your Base Are Belong to Us",
+      "year": 2000,
+      "category": "meme",
+      "description": "Неуклюжая английская фраза из заставки игры Zero Wing, изначально выпущенной в Японии.",
+      "image": "img/All_Your_Base_Are_Belong_to_Us.gif"
+    },
+    {
+      "id": "peanut-butter-jelly-time",
+      "title": "Peanut Butter Jelly Time",
+      "year": 2002,
+      "category": "meme",
+      "description": "Flash-анимация танцующего банана под песню Peanut Butter Jelly Time.",
+      "image": "img/Peanut_Butter_Jelly_Time.gif"
+    },
+    {
+      "id": "star-wars-kid",
+      "title": "Star Wars Kid",
+      "year": 2002,
+      "category": "meme",
+      "description": "Домашнее видео Жислена Разá, размахивающего воображаемым световым мечом.",
+      "image": "img/Star_Wars_Kid.gif"
+    },
+    {
+      "id": "badger-badger-badger",
+      "title": "Badger Badger Badger",
+      "year": 2003,
+      "category": "meme",
+      "description": "Flash-анимация британского автора Weebl с повторяющимися барсуками, грибом и змеёй.",
+      "image": "img/Badger_Badger_Badger.gif"
+    },
+    {
+      "id": "the-end-of-the-world",
+      "title": "The End of the World",
+      "year": 2003,
+      "category": "meme",
+      "description": "Flash-анимация Jason Windsor с сатирическим сценарием глобального кризиса.",
+      "image": "img/The_End_of_the_World.jpg"
+    },
+    {
+      "id": "numa-numa",
+      "title": "Numa Numa",
+      "year": 2004,
+      "category": "meme",
+      "description": "Веб-камера-видео Гэри Бролсмы, танцующего и подпевающего песне Dragostea Din Tei.",
+      "image": "img/Numa_Numa.gif"
+    },
+    {
+      "id": "disaster-girl",
+      "title": "Disaster Girl",
+      "year": 2005,
+      "category": "meme",
+      "description": "Фотография Зои Рот на фоне контролируемого горения здания.",
+      "image": "img/Disaster_Girl.jpeg"
+    },
+    {
+      "id": "leeroy-jenkins",
+      "title": "Leeroy Jenkins",
+      "year": 2005,
+      "category": "meme",
+      "description": "World of Warcraft-видео, в котором игрок внезапно бросается в бой с криком «Leeroy Jenkins».",
+      "image": "img/Leeroy_Jenkins.jpg"
+    },
+    {
+      "id": "pepe-the-frog",
+      "title": "Pepe the Frog",
+      "year": 2005,
+      "category": "meme",
+      "description": "Персонаж комикса Boy’s Club художника Мэтта Фьюри.",
+      "image": "img/Pepe_the_Frog.jpeg"
+    },
+    {
+      "id": "chocolate-rain",
+      "title": "Chocolate Rain",
+      "year": 2007,
+      "category": "meme",
+      "description": "Песня и клип Тэя Зондея, опубликованные на YouTube.",
+      "image": "img/Chocolate_Rain.gif"
+    },
+    {
+      "id": "dramatic-chipmunk",
+      "title": "Dramatic Chipmunk",
+      "year": 2007,
+      "category": "meme",
+      "description": "Кадр из японской телепередачи, в котором луговая собачка резко поворачивается к камере.",
+      "image": "img/Dramatic_Chipmunk.gif"
+    },
+    {
+      "id": "keyboard-cat",
+      "title": "Keyboard Cat",
+      "year": 2007,
+      "category": "meme",
+      "description": "Видео Чарли Шмидта с котом Фатсо, который выглядит так, будто играет на клавишных.",
+      "image": "img/Keyboard_Cat.gif"
+    },
+    {
+      "id": "rickroll",
+      "title": "Rickroll",
+      "year": 2007,
+      "category": "meme",
+      "description": "Розыгрыш, при котором вместо ожидаемой ссылки пользователь открывает клип Rick Astley — Never Gonna Give You Up.",
+      "image": "img/Rickroll.gif"
+    },
+    {
+      "id": "success-kid",
+      "title": "Success Kid",
+      "year": 2007,
+      "category": "meme",
+      "description": "Фотография малыша Сэмми Гринера, сжимающего кулак на пляже.",
+      "image": "img/Success_Kid.jpeg"
+    },
+    {
+      "id": "rage-comics",
+      "title": "Rage Comics",
+      "year": 2008,
+      "category": "meme",
+      "description": "Комиксы из простых лиц-реакций, которыми пользователи рассказывали короткие истории.",
+      "image": "img/Rage_Comics.jpeg"
+    },
+    {
+      "id": "trollface",
+      "title": "Trollface",
+      "year": 2008,
+      "category": "meme",
+      "description": "Комиксная рожица из веб-комикса Whynne, посвящённого троллингу.",
+      "image": "img/Trollface.jpeg"
+    },
+    {
+      "id": "advice-animals",
+      "title": "Advice Animals",
+      "year": 2009,
+      "category": "meme",
+      "description": "Формат изображения животного или персонажа с подписью сверху и снизу.",
+      "image": "img/Advice_Animals.jpeg"
+    },
+    {
+      "id": "forever-alone",
+      "title": "Forever Alone",
+      "year": 2009,
+      "category": "meme",
+      "description": "Персонаж из серии Rage Comics, изображающий одиночество и социальную неловкость.",
+      "image": "img/Forever_Alone.jpeg"
+    },
+    {
+      "id": "wojak-feels-guy",
+      "title": "Wojak / Feels Guy",
+      "year": 2009,
+      "category": "meme",
+      "description": "Простой рисунок лица, выражающего грусть или эмоциональную усталость.",
+      "image": "img/Wojak_Feels_Guy.jpeg"
+    },
+    {
+      "id": "doge",
+      "title": "Doge",
+      "year": 2010,
+      "category": "meme",
+      "description": "Фотография сиба-ину Кабосу; мем обычно сопровождается разноцветными фразами в намеренно необычном английском стиле.",
+      "image": "img/Doge.jpeg"
+    },
+    {
+      "id": "double-rainbow",
+      "title": "Double Rainbow",
+      "year": 2010,
+      "category": "meme",
+      "description": "Видео Пола Васкеса, эмоционально реагирующего на двойную радугу.",
+      "image": "img/Double_Rainbow.jpeg"
+    },
+    {
+      "id": "hide-the-pain-harold",
+      "title": "Hide the Pain Harold",
+      "year": 2011,
+      "category": "meme",
+      "description": "Стоковые фотографии венгерского инженера Андраша Арато с натянутой улыбкой.",
+      "image": "img/Hide_the_Pain_Harold.png"
+    },
+    {
+      "id": "is-this-a-pigeon",
+      "title": "Is This a Pigeon?",
+      "year": 2011,
+      "category": "meme",
+      "description": "Кадр из аниме The Brave Fighter of Sun Fighbird, где персонаж ошибочно принимает бабочку за голубя.",
+      "image": "img/Is_This_a_Pigeon.webp"
+    },
+    {
+      "id": "nyan-cat",
+      "title": "Nyan Cat",
+      "year": 2011,
+      "category": "meme",
+      "description": "Анимация кота с телом из поп-тартс, летящего с радужным следом; музыка связана с японской интернет-песней.",
+      "image": "img/Nyan_Cat.gif"
+    },
+    {
+      "id": "tebowing",
+      "title": "Tebowing",
+      "year": 2011,
+      "category": "meme",
+      "description": "Поза молитвы американского футболиста Тима Тибоу после удачных игровых моментов.",
+      "image": "img/Tebowing.webp"
+    },
+    {
+      "id": "bad-luck-brian",
+      "title": "Bad Luck Brian",
+      "year": 2012,
+      "category": "meme",
+      "description": "Школьная фотография Кайла Крейвена с подписью о нелепой неудаче.",
+      "image": "img/Bad_Luck_Brian.webp"
+    },
+    {
+      "id": "call-me-maybe",
+      "title": "Call Me Maybe",
+      "year": 2012,
+      "category": "meme",
+      "description": "Поп-песня Карли Рэй Джепсен и липсинк-видео стали основой мемов.",
+      "image": "img/Call_Me_Maybe.jpg"
+    },
+    {
+      "id": "gangnam-style",
+      "title": "Gangnam Style",
+      "year": 2012,
+      "category": "meme",
+      "description": "Музыкальный клип южнокорейского исполнителя PSY с узнаваемым танцем.",
+      "image": "img/Gangnam_Style.webp"
+    },
+    {
+      "id": "grumpy-cat",
+      "title": "Grumpy Cat",
+      "year": 2012,
+      "category": "meme",
+      "description": "Фотографии кошки Тардар Соус с характерным недовольным выражением морды.",
+      "image": "img/Grumpy_Cat.jpeg"
+    },
+    {
+      "id": "overly-attached-girlfriend",
+      "title": "Overly Attached Girlfriend",
+      "year": 2012,
+      "category": "meme",
+      "description": "Пародийное видео Лайны Моррис для конкурса, связанного с песней Джастина Бибера.",
+      "image": "img/Overly_Attached_Girlfriend.webp"
+    },
+    {
+      "id": "harlem-shake",
+      "title": "Harlem Shake",
+      "year": 2013,
+      "category": "meme",
+      "description": "Танцевальный формат под композицию Baauer: спокойная сцена резко сменяется хаотичным танцем группы.",
+      "image": "img/Harlemshake.webp"
+    },
+    {
+      "id": "this-is-fine",
+      "title": "This Is Fine",
+      "year": 2013,
+      "category": "meme",
+      "description": "Панель комикса Gunshow художника KC Green: собака спокойно сидит в комнате, охваченной огнём.",
+      "image": "img/This_Is_Fine.jpg"
+    },
+    {
+      "id": "what-does-the-fox-say",
+      "title": "What Does the Fox Say?",
+      "year": 2013,
+      "category": "meme",
+      "description": "Комедийная песня норвежского дуэта Ylvis о звуках, которые издаёт лиса.",
+      "image": "img/What_Does_the_Fox_Say.jpg"
+    },
+    {
+      "id": "vine-boom",
+      "title": "Vine Boom",
+      "year": 2014,
+      "category": "meme",
+      "description": "Громкий басовый звуковой эффект, добавлявшийся к неожиданному появлению или акценту.",
+      "image": "img/Vine_Boom.jpg"
+    },
+    {
+      "id": "distracted-boyfriend",
+      "title": "Distracted Boyfriend",
+      "year": 2015,
+      "category": "meme",
+      "description": "Стоковая фотография Антонио Гильема с мужчиной, оглядывающимся на проходящую женщину.",
+      "image": "img/Distracted_Boyfriend.jpeg"
+    },
+    {
+      "id": "left-shark",
+      "title": "Left Shark",
+      "year": 2015,
+      "category": "meme",
+      "description": "Танцор в костюме акулы на шоу Кэти Перри во время Super Bowl.",
+      "image": "img/Left_Shark.webp"
+    },
+    {
+      "id": "the-dress",
+      "title": "The Dress",
+      "year": 2015,
+      "category": "meme",
+      "description": "Фотография платья, которое разные люди воспринимали как сине-чёрное или бело-золотое.",
+      "image": "img/The_Dress.jpeg"
+    },
+    {
+      "id": "what-are-those",
+      "title": "What Are Those?",
+      "year": 2015,
+      "category": "meme",
+      "description": "Vine-ролик Брэндона Мура, высмеивающий обувь полицейского.",
+      "image": "img/What_Are_Those.jpg"
+    },
+    {
+      "id": "bottle-flip-challenge",
+      "title": "Bottle Flip Challenge",
+      "year": 2016,
+      "category": "meme",
+      "description": "Видеотренд с подбрасыванием частично наполненной бутылки, которая должна приземлиться вертикально.",
+      "image": "img/Bottle_Flip_Challenge.jpg"
+    },
+    {
+      "id": "damn-daniel",
+      "title": "Damn Daniel",
+      "year": 2016,
+      "category": "meme",
+      "description": "Короткие Snapchat-видео Джоша Холца, который хвалил белые кеды друга Дэниела Лары.",
+      "image": "img/Damn_Daniel.webp"
+    },
+    {
+      "id": "roll-safe",
+      "title": "Roll Safe",
+      "year": 2016,
+      "category": "meme",
+      "description": "Кадр актёра Кайоде Эвуми из веб-сериала Hood Documentary, где он указывает на висок.",
+      "image": "img/Roll_Safe.jpg"
+    },
+    {
+      "id": "expanding-brain",
+      "title": "Expanding Brain",
+      "year": 2017,
+      "category": "meme",
+      "description": "Многоуровневый шаблон изображений мозга, который якобы становится всё более развитым.",
+      "image": "img/Expanding_Brain.webp"
+    },
+    {
+      "id": "mocking-spongebob",
+      "title": "Mocking SpongeBob",
+      "year": 2017,
+      "category": "meme",
+      "description": "Кадр из мультсериала SpongeBob SquarePants, использующийся для передразнивания чужой фразы.",
+      "image": "img/Mocking_SpongeBob.jpeg"
+    },
+    {
+      "id": "salt-bae",
+      "title": "Salt Bae",
+      "year": 2017,
+      "category": "meme",
+      "description": "Видео повара Нусрета Гёкче, эффектно посыпающего мясо солью.",
+      "image": "img/Salt_Bae.jpg"
+    },
+    {
+      "id": "stonks",
+      "title": "Stonks",
+      "year": 2017,
+      "category": "meme",
+      "description": "Изображение Meme Man на фоне графиков акций; подпись намеренно искажает слово stocks.",
+      "image": "img/Stonks.jpeg"
+    },
+    {
+      "id": "ugandan-knuckles",
+      "title": "Ugandan Knuckles",
+      "year": 2017,
+      "category": "meme",
+      "description": "Искажённая 3D-модель персонажа Knuckles из Sonic, использовавшаяся в VRChat.",
+      "image": "img/Ugandan_Knuckles.webp"
+    },
+    {
+      "id": "among-us-sus",
+      "title": "Among Us / Sus",
+      "year": 2018,
+      "category": "meme",
+      "description": "Многопользовательская игра Among Us; слово «sus» — сокращение от английского suspicious («подозрительный»).",
+      "image": "img/Among_Us_Sus.webp"
+    },
+    {
+      "id": "big-chungus",
+      "title": "Big Chungus",
+      "year": 2018,
+      "category": "meme",
+      "description": "Округлый Багз Банни из мультфильма Wabbit Twouble (1941), переосмысленный как интернет-шутка.",
+      "image": "img/Big_Chungus.jpg"
+    },
+    {
+      "id": "change-my-mind",
+      "title": "Change My Mind",
+      "year": 2018,
+      "category": "meme",
+      "description": "Фото Стивена Краудера за столом с табличкой «Change My Mind».",
+      "image": "img/Change_My_Mind.webp"
+    },
+    {
+      "id": "surprised-pikachu",
+      "title": "Surprised Pikachu",
+      "year": 2018,
+      "category": "meme",
+      "description": "Кадр с Пикачу из мультсериала Pokémon с удивлённым выражением морды.",
+      "image": "img/Surprised_Pikachu.webp"
+    },
+    {
+      "id": "yanny-or-laurel",
+      "title": "Yanny or Laurel",
+      "year": 2018,
+      "category": "meme",
+      "description": "Короткая аудиозапись, которую разные слушатели воспринимали как слово Yanny или Laurel.",
+      "image": "img/Yanny_or_Laurel.jpg"
+    },
+    {
+      "id": "baby-yoda-grogu",
+      "title": "Baby Yoda / Grogu",
+      "year": 2019,
+      "category": "meme",
+      "description": "Персонаж Грогу из сериала The Mandalorian, прозванный зрителями Baby Yoda.",
+      "image": "img/Baby_Yoda_Grogu.jpg"
+    },
+    {
+      "id": "ok-boomer",
+      "title": "OK Boomer",
+      "year": 2019,
+      "category": "meme",
+      "description": "Выражение, использовавшееся в ответ на воспринимаемые как устаревшие взгляды старшего поколения.",
+      "image": "img/OK_Boomer.webp"
+    },
+    {
+      "id": "woman-yelling-at-a-cat",
+      "title": "Woman Yelling at a Cat",
+      "year": 2019,
+      "category": "meme",
+      "description": "Коллаж из кадра реалити-шоу The Real Housewives of Beverly Hills и фотографии кота Смаджа.",
+      "image": "img/Woman_Yelling_at_a_Cat.jpg"
+    },
+    {
+      "id": "coffin-dance",
+      "title": "Coffin Dance",
+      "year": 2020,
+      "category": "meme",
+      "description": "Видео ганских носильщиков гробов, исполняющих синхронный танец; в мемах часто использовался трек Astronomia.",
+      "image": "img/Coffin_Dance.jpg"
+    },
+    {
+      "id": "amogus",
+      "title": "Amogus",
+      "year": 2021,
+      "category": "meme",
+      "description": "Абсурдная стилизация персонажа Among Us и названия игры.",
+      "image": "img/Amogus.jpeg"
+    },
+    {
+      "id": "bernie-sanders-mittens",
+      "title": "Bernie Sanders Mittens",
+      "year": 2021,
+      "category": "meme",
+      "description": "Фотография сенатора Берни Сандерса в варежках на инаугурации президента США.",
+      "image": "img/Bernie_Sanders_Mittens.webp"
+    },
+    {
+      "id": "bing-chilling",
+      "title": "Bing Chilling",
+      "year": 2021,
+      "category": "meme",
+      "description": "Клип Джона Сины, произносящего по-китайски фразу о мороженом.",
+      "image": "img/Bing_Chilling.jpg"
+    },
+    {
+      "id": "sea-shanty-wellerman",
+      "title": "Sea Shanty / Wellerman",
+      "year": 2021,
+      "category": "meme",
+      "description": "Песня Wellerman стала основой коллективных музыкальных видео в TikTok.",
+      "image": "img/Sea_Shanty_Wellerman.jpg"
+    },
+    {
+      "id": "corn-kid",
+      "title": "Corn Kid",
+      "year": 2022,
+      "category": "meme",
+      "description": "Интервью мальчика Тарика о том, как сильно он любит кукурузу.",
+      "image": "img/CornKid.webp"
+    },
+    {
+      "id": "gentleminions",
+      "title": "Gentleminions",
+      "year": 2022,
+      "category": "meme",
+      "description": "Подростки приходили на показы Minions: The Rise of Gru в костюмах и снимали торжественные видео.",
+      "image": "img/Gentleminions.webp"
+    },
+    {
+      "id": "let-me-do-it-for-you",
+      "title": "Let Me Do It for You",
+      "year": 2022,
+      "category": "meme",
+      "description": "Аудиомем с песней и изображениями борзой собаки, которая будто бы достаёт предмет длинным носом.",
+      "image": "img/Let_Me_Do_It_for_You.jpg"
+    },
+    {
+      "id": "morbius-it-s-morbin-time",
+      "title": "Morbius / It's Morbin' Time",
+      "year": 2022,
+      "category": "meme",
+      "description": "Мемы вокруг фильма Morbius с Джаредом Лето, особенно вымышленная фраза «It's Morbin' Time».",
+      "image": "img/Morbius_Its_Morbin_Time.jpeg"
+    },
+    {
+      "id": "wednesday-dance",
+      "title": "Wednesday Dance",
+      "year": 2022,
+      "category": "meme",
+      "description": "Танец Уэнсдей Аддамс из сериала Wednesday, исполненный Дженной Ортегой.",
+      "image": "img/Wednesday_Dance.jpg"
+    },
+    {
+      "id": "barbenheimer",
+      "title": "Barbenheimer",
+      "year": 2023,
+      "category": "meme",
+      "description": "Совместное интернет-обсуждение одновременного выхода фильмов Barbie и Oppenheimer.",
+      "image": "img/Barbenheimer.jpg"
+    },
+    {
+      "id": "grimace-shake",
+      "title": "Grimace Shake",
+      "year": 2023,
+      "category": "meme",
+      "description": "Напиток McDonald’s, который стал основой для абсурдных хоррор-пародий в TikTok.",
+      "image": "img/Grimace_Shake.jpg"
+    },
+    {
+      "id": "just-a-chill-guy",
+      "title": "Just a Chill Guy",
+      "year": 2023,
+      "category": "meme",
+      "description": "Рисунок спокойного антропоморфного пса в повседневной одежде, созданный художником Филипом Бэнксом.",
+      "image": "img/Just_a_Chill_Guy.jpg"
+    },
+    {
+      "id": "npc-live-streams",
+      "title": "NPC Live Streams",
+      "year": 2023,
+      "category": "meme",
+      "description": "Стримеры повторяли фразы и жесты в ответ на виртуальные подарки зрителей, имитируя игровых NPC.",
+      "image": "img/NPC_Live_Streams.webp"
+    },
+    {
+      "id": "pedro-pascal-eating-sandwich",
+      "title": "Pedro Pascal Eating Sandwich",
+      "year": 2023,
+      "category": "meme",
+      "description": "Короткий фрагмент с актёром Педро Паскалем, который ест сэндвич в интервью.",
+      "image": "img/Pedro_Pascal_Eating_Sandwich.jpg"
+    },
+    {
+      "id": "rizz",
+      "title": "Rizz",
+      "year": 2023,
+      "category": "meme",
+      "description": "Сленговое слово для обозначения обаяния; популяризировалось стримерами и TikTok.",
+      "image": null
+    },
+    {
+      "id": "roman-empire-trend",
+      "title": "Roman Empire Trend",
+      "year": 2023,
+      "category": "meme",
+      "description": "Тренд, в котором людей спрашивали, как часто они думают о Римской империи.",
+      "image": "img/Roman_Empire_Trend.webp"
+    },
+    {
+      "id": "skibidi-toilet",
+      "title": "Skibidi Toilet",
+      "year": 2023,
+      "category": "meme",
+      "description": "Серия сюрреалистичных анимаций DaFuq!?Boom! с поющими головами в туалетах.",
+      "image": "img/Skibidi_Toilet.jpg"
+    },
+    {
+      "id": "subway-surfers-split-screen",
+      "title": "Subway Surfers Split Screen",
+      "year": 2023,
+      "category": "meme",
+      "description": "Формат видео, в котором рассказ сопровождается параллельным игровым роликом для удержания внимания.",
+      "image": "img/Subway_Surfers_Split_Screen.gif"
+    },
+    {
+      "id": "brat-summer",
+      "title": "Brat Summer",
+      "year": 2024,
+      "category": "meme",
+      "description": "Культурный тренд вокруг альбома Brat певицы Charli XCX и его яркой зелёной эстетики.",
+      "image": "img/Brat_Summer.png"
+    },
+    {
+      "id": "brazilian-miku",
+      "title": "Brazilian Miku",
+      "year": 2024,
+      "category": "meme",
+      "description": "Фанатская иллюстрация Хацунэ Мику в образе, вдохновлённом бразильской культурой.",
+      "image": "img/Brazilian_Miku.jpg"
+    },
+    {
+      "id": "hawk-tuah",
+      "title": "Hawk Tuah",
+      "year": 2024,
+      "category": "meme",
+      "description": "Уличное интервью, в котором участница Хейли Уэлч произнесла неожиданную фразу, ставшую вирусной.",
+      "image": "img/Hawk_Tuah.jpg"
+    },
+    {
+      "id": "moo-deng",
+      "title": "Moo Deng",
+      "year": 2024,
+      "category": "meme",
+      "description": "Детёныш карликового бегемота из тайского зоопарка Khao Kheow Open Zoo.",
+      "image": "img/MooDeng.jpg"
+    },
+    {
+      "id": "tiktok-rizz-party",
+      "title": "TikTok Rizz Party",
+      "year": 2024,
+      "category": "meme",
+      "description": "Вирусное видео с группой подростков на вечеринке, ставшее объектом мемных монтажей.",
+      "image": "img/TikTok_Rizz_Party.jpg"
+    },
+    {
+      "id": "very-demure-very-mindful",
+      "title": "Very Demure, Very Mindful",
+      "year": 2024,
+      "category": "meme",
+      "description": "Фраза Джулс Леброн из видео о сдержанном и аккуратном поведении.",
+      "image": "img/Very_Demure_Very_Mindful.jpg"
+    },
+    {
+      "id": "aura-farming",
+      "title": "Aura Farming",
+      "year": 2025,
+      "category": "meme",
+      "description": "Сленговое выражение для демонстративно эффектного поведения, которое будто бы накапливает «ауру».",
+      "image": "img/Aura_Farming.jpg"
+    },
+    {
+      "id": "chicken-jockey",
+      "title": "Chicken Jockey",
+      "year": 2025,
+      "category": "meme",
+      "description": "Мем вокруг сцены с маленьким зомби-наездником из фильма A Minecraft Movie и реакции зрителей.",
+      "image": "img/Chicken_Jockey.webp"
+    },
+    {
+      "id": "clanker",
+      "title": "Clanker",
+      "year": 2025,
+      "category": "meme",
+      "description": "Слово из вселенной Star Wars, применяемое в шутках к роботам и системам искусственного интеллекта.",
+      "image": "img/Clanker.jpg"
+    },
+    {
+      "id": "coldplay-kiss-cam",
+      "title": "Coldplay Kiss Cam",
+      "year": 2025,
+      "category": "meme",
+      "description": "Видео с концерта Coldplay, где камера показала пару, пытавшуюся скрыться от внимания публики.",
+      "image": "img/Coldplay_Kiss_Cam.webp"
+    },
+    {
+      "id": "gen-z-stare",
+      "title": "Gen Z Stare",
+      "year": 2025,
+      "category": "meme",
+      "description": "Выражение, описывающее предполагаемый нейтральный или молчаливый взгляд представителей поколения Z.",
+      "image": "img/Gen_Z_Stare.webp"
+    },
+    {
+      "id": "great-meme-reset",
+      "title": "Great Meme Reset",
+      "year": 2025,
+      "category": "meme",
+      "description": "Идея шуточного «сброса» интернет-мемов к более старому стилю в ответ на перенасыщение brainrot.",
+      "image": "img/Great_Meme_Reset.png"
+    },
+    {
+      "id": "italian-brainrot",
+      "title": "Italian Brainrot",
+      "year": 2025,
+      "category": "meme",
+      "description": "Волна сюрреалистичных AI-изображений и роликов с псевдоитальянскими именами и гибридными существами.",
+      "image": "img/Italian_Brainrot.jpg"
+    },
+    {
+      "id": "six-seven-6-7",
+      "title": "Six Seven / 6-7",
+      "year": 2025,
+      "category": "meme",
+      "description": "Сетевой возглас и жест, популяризированные короткими видео и музыкальными/спортивными отсылками; точное происхождение трактуется по-разному.",
+      "image": "img/Six_Seven.jpg"
+    },
+    {
+      "id": "tralalero-tralala",
+      "title": "Tralalero Tralala",
+      "year": 2025,
+      "category": "meme",
+      "description": "Один из наиболее узнаваемых персонажей волны Italian Brainrot — сюрреалистичный гибрид с синтетической озвучкой.",
+      "image": "img/Tralalero_Tralala.webp"
+    },
+    {
+      "id": "tung-tung-tung-sahur",
+      "title": "Tung Tung Tung Sahur",
+      "year": 2025,
+      "category": "meme",
+      "description": "Персонаж из волны AI brainrot, связанный с ритмической фразой и сюрреалистическим образом.",
+      "image": "img/Tung_Tung_Tung_Sahur.jpg"
+    },
+    {
+      "id": "2026-is-the-new-2016",
+      "title": "2026 Is the New 2016",
+      "year": 2026,
+      "category": "meme",
+      "description": "Ностальгический тренд, предлагающий вернуться к эстетике, музыке, фильтрам и мемам 2016 года.",
+      "image": "img/2026_Is_the_New_2016.jpg"
+    },
+    {
+      "id": "qualcomm",
+      "title": "Qualcomm",
+      "year": 1985,
+      "category": "company",
+      "description": "Основана в США Ирвином Джейкобсом, Эндрю Витерби и коллегами; занималась беспроводной связью и цифровыми коммуникациями.",
+      "image": "img/Qualcomm.jpeg"
+    },
+    {
+      "id": "nokia",
+      "title": "Nokia",
+      "year": 1865,
+      "category": "company",
+      "description": "Компания начиналась как промышленное предприятие в Финляндии. В XX веке развивала электронику и телекоммуникации, а в 1990-х стала одним из ведущих производителей мобильных телефонов.",
+      "image": "img/Nokia.jpeg"
+    },
+    {
+      "id": "ericsson",
+      "title": "Ericsson",
+      "year": 1876,
+      "category": "company",
+      "description": "Создана Ларсом Магнусом Эрикссоном в Швеции как мастерская телеграфного оборудования.",
+      "image": "img/Ericsson.jpeg"
+    },
+    {
+      "id": "arm",
+      "title": "ARM",
+      "year": 1990,
+      "category": "company",
+      "description": "Возникла в Великобритании как совместное предприятие Acorn Computers, Apple и VLSI Technology для развития энергоэффективной процессорной архитектуры.",
+      "image": "img/ARM.jpeg"
+    },
+    {
+      "id": "juniper",
+      "title": "Juniper Networks",
+      "year": 1996,
+      "category": "company",
+      "description": "Создана в США для разработки высокопроизводительных маршрутизаторов и сетевых решений.",
+      "image": "img/Juniper.jpeg"
+    },
+    {
+      "id": "redhat",
+      "title": "Red Hat",
+      "year": 1993,
+      "category": "company",
+      "description": "Выросла из распространения Linux и открытого ПО, предложив коммерческую поддержку и корпоративные решения.",
+      "image": "img/RedHat.jpeg"
+    },
+    {
+      "id": "alibaba",
+      "title": "Alibaba Group",
+      "year": 1999,
+      "category": "company",
+      "description": "Создана в Китае как онлайн-площадка для связи производителей и покупателей, особенно в сегменте B2B.",
+      "image": "img/Alibaba.jpeg"
+    },
+    {
+      "id": "tencent",
+      "title": "Tencent",
+      "year": 1998,
+      "category": "company",
+      "description": "Создана в Китае и получила широкую известность благодаря мессенджеру QQ.",
+      "image": "img/Tencent.jpeg"
+    },
+    {
+      "id": "baidu",
+      "title": "Baidu",
+      "year": 2000,
+      "category": "company",
+      "description": "Создана в Китае как поисковая система для китайскоязычного интернета.",
+      "image": "img/Baidu.jpeg"
+    },
+    {
+      "id": "samsung",
+      "title": "Samsung Electronics",
+      "year": 1969,
+      "category": "company",
+      "description": "Создана в Южной Корее и стала крупным производителем электроники, полупроводников и мобильных устройств.",
+      "image": "img/Samsung.jpeg"
+    },
+    {
+      "id": "bytedance",
+      "title": "ByteDance",
+      "year": 2012,
+      "category": "company",
+      "description": "Создана в Китае как технологическая компания, специализирующаяся на контентных платформах и алгоритмических рекомендациях.",
+      "image": "img/ByteDance.jpeg"
+    },
+    {
+      "id": "fastly",
+      "title": "Fastly",
+      "year": 2011,
+      "category": "company",
+      "description": "Создана для ускорения доставки веб-контента и приложений через распределённую edge-инфраструктуру.",
+      "image": "img/Fastly.jpeg"
+    },
+    {
+      "id": "akamai",
+      "title": "Akamai",
+      "year": 1998,
+      "category": "company",
+      "description": "Выросла из исследований распределённой доставки контента и идеи размещать копии данных ближе к пользователям.",
+      "image": "img/Akamai.jpeg"
+    },
+    {
+      "id": "nvidia",
+      "title": "NVIDIA",
+      "year": 1993,
+      "category": "company",
+      "description": "Создана в США для разработки графических процессоров и технологий компьютерной графики.",
+      "image": "img/NVIDIA.jpeg"
+    },
+    {
+      "id": "1c",
+      "title": "1С",
+      "year": 1991,
+      "category": "company",
+      "description": "Компания создана в Москве и начала с разработки программ для автоматизации учёта и управления. Название связано с принципом получения нужной информации в один клик.",
+      "image": "img/1C.jpeg"
+    },
+    {
+      "id": "rambler",
+      "title": "Rambler",
+      "year": 1996,
+      "category": "company",
+      "description": "Одна из первых российских поисковых систем, разработка которой связана с Дмитрием Крюковым и ранним этапом формирования русскоязычного веба.",
+      "image": "img/Rambler.jpeg"
+    },
+    {
+      "id": "yandex",
+      "title": "Яндекс",
+      "year": 1997,
+      "category": "company",
+      "description": "Поисковые технологии создавались Аркадием Воложем, Ильёй Сегаловичем и коллегами. Название Yandex придумано в 1993 году; поисковая система публично представлена в 1997-м.",
+      "image": "img/Yandex.jpeg"
+    },
+    {
+      "id": "kaspersky",
+      "title": "Лаборатория Касперского",
+      "year": 1997,
+      "category": "company",
+      "description": "Компания выросла из работы Евгения Касперского и специалистов по обнаружению и удалению компьютерных вирусов. Предпосылки относятся к концу 1980-х, сама компания создана в 1997 году.",
+      "image": "img/Kaspersky.jpeg"
+    },
+    {
+      "id": "ozon",
+      "title": "Ozon",
+      "year": 1998,
+      "category": "company",
+      "description": "Начинался как интернет-магазин книг и мультимедийной продукции. Ранняя модель была ориентирована на онлайн-каталог и доставку заказов.",
+      "image": "img/Ozon.jpeg"
+    },
+    {
+      "id": "mailru",
+      "title": "Mail.ru",
+      "year": 1998,
+      "category": "company",
+      "description": "Почтовый сервис возник в конце 1990-х и стал одним из популярных способов электронной коммуникации в Рунете.",
+      "image": "img/MailRu.jpeg"
+    },
+    {
+      "id": "hh",
+      "title": "HeadHunter / hh.ru",
+      "year": 2000,
+      "category": "company",
+      "description": "Создавался как онлайн-площадка для поиска работы и подбора сотрудников.",
+      "image": "img/HH.jpeg"
+    },
+    {
+      "id": "vk",
+      "title": "VK / ВКонтакте",
+      "year": 2006,
+      "category": "company",
+      "description": "Социальная сеть была запущена Павлом Дуровым и командой в 2006 году; изначально сервис ориентировался на общение и поиск знакомых.",
+      "image": "img/VK.jpeg"
+    },
+    {
+      "id": "avito",
+      "title": "Avito",
+      "year": 2007,
+      "category": "company",
+      "description": "Появился как площадка онлайн-объявлений, где пользователи могли размещать предложения о продаже вещей и услуг.",
+      "image": "img/Avito.jpeg"
+    },
+    {
+      "id": "wildberries",
+      "title": "Wildberries",
+      "year": 2004,
+      "category": "company",
+      "description": "Начинался как интернет-магазин одежды, затем перешёл к модели маркетплейса.",
+      "image": "img/Wildberries.jpeg"
+    },
+    {
+      "id": "2gis",
+      "title": "2ГИС",
+      "year": 1999,
+      "category": "company",
+      "description": "Вырос из электронного справочника организаций и городской карты; важной особенностью стала подробная информация о компаниях и городской инфраструктуре.",
+      "image": "img/2GIS.jpeg"
+    },
+    {
+      "id": "tinkoff",
+      "title": "Т-Банк (ранее Тинькофф)",
+      "year": 2006,
+      "category": "company",
+      "description": "Банк развивал дистанционную модель обслуживания без традиционной сети отделений, используя сайт, телефон и мобильные приложения.",
+      "image": "img/Tinkoff.jpeg"
+    },
+    {
+      "id": "selectel",
+      "title": "Selectel",
+      "year": 2008,
+      "category": "company",
+      "description": "Развивал услуги дата-центров и серверной инфраструктуры для размещения сайтов, приложений и IT-систем.",
+      "image": "img/Selectel.jpeg"
+    },
+    {
+      "id": "nginx",
+      "title": "Nginx",
+      "year": 2004,
+      "category": "company",
+      "description": "Веб-сервер создан Игорем Сысоевым для эффективной обработки большого количества соединений и высокой нагрузки.",
+      "image": "img/Nginx.jpeg"
+    },
+    {
+      "id": "jetbrains",
+      "title": "JetBrains",
+      "year": 2000,
+      "category": "company",
+      "description": "Компания создана разработчиками, которые хотели улучшить инструменты программирования и продуктивность инженеров.",
+      "image": "img/JetBrains.jpeg"
+    },
+    {
+      "id": "olbansky",
+      "title": "Олбанский язык / «язык падонкафф»",
+      "year": 1990,
+      "category": "meme",
+      "description": "Сетевой жаргон вырос из намеренно искажённого написания слов, фонетических замен, сокращений и игровых ошибок. Он развивался в форумах, гостевых книгах и ранних блогах.",
+      "image": "img/Olbansky.jpeg"
+    },
+    {
+      "id": "afftar",
+      "title": "«Аффтар жжот»",
+      "year": 2000,
+      "category": "meme",
+      "description": "Ироничная похвала автору необычного или смешного сообщения; написание отражает орфографическую игру ранних форумов.",
+      "image": "img/Afftar.jpeg"
+    },
+    {
+      "id": "preved",
+      "title": "«Превед, медвед!»",
+      "year": 2006,
+      "category": "meme",
+      "description": "В основе — картина американского художника Джона Лури Bear Surprise. В феврале 2006 года на Dirty.ru изображению добавили реплику «Превед!», после чего картинка стала вирусной.",
+      "image": "img/Preved.jpeg"
+    },
+    {
+      "id": "svidetel",
+      "title": "Свидетель из Фрязино",
+      "year": 2006,
+      "category": "meme",
+      "description": "Мем вырос из фотографии гостя свадебного торжества во Фрязино. Необычный серьёзный образ человека стал основой для фотомонтажей.",
+      "image": "img/Svidetel.jpeg"
+    },
+    {
+      "id": "upyachka",
+      "title": "Упячка",
+      "year": 2007,
+      "category": "meme",
+      "description": "Абсурдистское интернет-сообщество и медиавирус с намеренно бессмысленными словами, гротескными картинками и пародией на сетевые набеги.",
+      "image": "img/Upyachka.jpeg"
+    },
+    {
+      "id": "demotivators",
+      "title": "Демотиваторы",
+      "year": 2000,
+      "category": "meme",
+      "description": "Формат возник как пародия на мотивирующие плакаты: чёрная рамка, изображение и короткая ироничная подпись.",
+      "image": "img/Demotivators.jpeg"
+    },
+    {
+      "id": "fiasko",
+      "title": "«Это фиаско, братан!»",
+      "year": 2011,
+      "category": "meme",
+      "description": "Фраза связана с вирусным роликом о собаке, неудачно преодолевающей препятствие; реплика хозяина стала самостоятельной цитатой.",
+      "image": "img/Fiasko.jpeg"
+    },
+    {
+      "id": "ktotakoy",
+      "title": "«Ты кто такой? Давай, до свидания!»",
+      "year": 2012,
+      "category": "meme",
+      "description": "Фраза стала известна благодаря видеозаписи конфликта; эмоциональная реплика оказалась особенно запоминающейся.",
+      "image": "img/KtoTakoy.jpeg"
+    },
+    {
+      "id": "nichosi",
+      "title": "«Ничоси»",
+      "year": 2010,
+      "category": "meme",
+      "description": "Разговорная реакция удивления, получившая распространение благодаря видеофрагментам и повторному использованию в комментариях.",
+      "image": "img/Nichosi.jpeg"
+    },
+    {
+      "id": "zhdun",
+      "title": "Ждун",
+      "year": 2016,
+      "category": "meme",
+      "description": "Основан на скульптуре Homunculus Loxodontus нидерландской художницы Маргрит ван Бреворт, созданной для медицинского центра в Лейдене.",
+      "image": "img/Zhdun.jpeg"
+    },
+    {
+      "id": "denginet",
+      "title": "«Денег нет, но вы держитесь»",
+      "year": 2016,
+      "category": "meme",
+      "description": "Фраза стала мемом после публичного ответа Дмитрия Медведева жителям Крыма в 2016 году.",
+      "image": "img/DengiNet.jpeg"
+    },
+    {
+      "id": "vzhuh",
+      "title": "«Вжух»",
+      "year": 2017,
+      "category": "meme",
+      "description": "Образ кота с волшебной палочкой стал визуальной шуткой о мгновенном изменении ситуации.",
+      "image": "img/Vzhuh.jpeg"
+    },
+    {
+      "id": "natash",
+      "title": "«Наташ, мы всё уронили»",
+      "year": 2010,
+      "category": "meme",
+      "description": "Мем построен на изображении кошек, которые обращаются к хозяйке Наташе с сообщением о случившемся беспорядке.",
+      "image": "img/Natash.jpeg"
+    },
+    {
+      "id": "sova",
+      "title": "«А я думала, сова»",
+      "year": 2010,
+      "category": "meme",
+      "description": "Мемная фраза из вирусного видео стала узнаваемой благодаря неожиданной интонации и комическому контексту.",
+      "image": "img/Sova.jpeg"
+    },
+    {
+      "id": "floppa",
+      "title": "Шлёпа / Big Floppa",
+      "year": 2020,
+      "category": "meme",
+      "description": "Мемный образ каракала по кличке Гоша, которого в сети прозвали Big Floppa; в русскоязычных сообществах закрепилось имя «Шлёпа».",
+      "image": "img/Floppa.jpeg"
+    },
+    {
+      "id": "grib",
+      "title": "«Чё вы мой гриб снимаете?»",
+      "year": 2020,
+      "category": "meme",
+      "description": "Фраза стала узнаваемой благодаря короткому видео, в котором герой эмоционально реагирует на съёмку гриба.",
+      "image": "img/Grib.jpeg"
+    },
+    {
+      "id": "brainrot",
+      "title": "Italian Brainrot в русскоязычных версиях",
+      "year": 2025,
+      "category": "meme",
+      "description": "Международный AI-мем, который активно адаптировали русскоязычные пользователи; он не является изначально русским.",
+      "image": "img/Brainrot.jpeg"
+    },
+    {
+      "id": "www",
+      "title": "World Wide Web",
+      "year": 1989,
+      "category": "tech",
+      "description": "Система связанных документов и ресурсов, предложенная Тимом Бернерсом-Ли."
+    },
+    {
+      "id": "html",
+      "title": "HTML",
+      "year": 1991,
+      "category": "tech",
+      "description": "Язык разметки, с которого началась публикация структурированных веб-страниц."
+    },
+    {
+      "id": "wiki",
+      "title": "Wikipedia",
+      "year": 2001,
+      "category": "site",
+      "description": "Свободная онлайн-энциклопедия, создаваемая сообществом авторов."
+    },
+    {
+      "id": "facebook",
+      "title": "Facebook",
+      "year": 2004,
+      "category": "site",
+      "description": "Социальная сеть, повлиявшая на развитие онлайн-коммуникации."
+    },
+    {
+      "id": "twitter",
+      "title": "Twitter / X",
+      "year": 2006,
+      "category": "site",
+      "description": "Сервис коротких сообщений, повлиявший на онлайн-новости и публичные дискуссии."
+    },
+    {
+      "id": "bitcoin",
+      "title": "Bitcoin",
+      "year": 2009,
+      "category": "tech",
+      "description": "Децентрализованная цифровая система, основанная на блокчейне."
+    },
+    {
+      "id": "minecraft",
+      "title": "Minecraft",
+      "year": 2011,
+      "category": "site",
+      "description": "Игра и творческая платформа с огромной культурой пользовательских серверов и видео."
+    },
+    {
+      "id": "dancingbaby",
+      "title": "Dancing Baby",
+      "year": 1996,
+      "category": "meme",
+      "description": "Один из ранних вирусных интернет-феноменов — короткая 3D-анимация танцующего младенца."
+    },
+    {
+      "id": "nyan",
+      "title": "Nyan Cat",
+      "year": 2011,
+      "category": "meme",
+      "description": "Вирусная анимация кота, летящего через космос с радужным следом."
+    },
+    {
+      "id": "tiktok",
+      "title": "TikTok",
+      "year": 2016,
+      "category": "site",
+      "description": "Платформа коротких видео, сильно повлиявшая на интернет-культуру."
+    },
+    {
+      "id": "threads",
+      "title": "Threads",
+      "year": 2023,
+      "category": "site",
+      "description": "Социальная платформа для текстовых публикаций и обсуждений."
+    },
+    {
+      "id": "aiweb",
+      "title": "Генеративный веб",
+      "year": 2024,
+      "category": "event",
+      "description": "Период быстрого распространения генеративных инструментов для текста, изображений, видео и кода."
+    },
+    {
+      "id": "arpanetmail",
+      "title": "Электронная почта",
+      "year": 1971,
+      "category": "tech",
+      "description": "Сетевые сообщения стали одним из первых массовых способов общения через компьютерные сети."
+    },
+    {
+      "id": "memegrumpy",
+      "title": "Grumpy Cat",
+      "year": 2012,
+      "category": "meme",
+      "description": "Мем с недовольной кошкой, ставший одним из символов культуры вирусных изображений."
+    },
+    {
+      "id": "web2",
+      "title": "Web 2.0",
+      "year": 2004,
+      "category": "event",
+      "description": "Переход к интерактивным сервисам, пользовательскому контенту и социальным платформам."
+    },
+    {
+      "id": "cloud",
+      "title": "Облачные вычисления",
+      "year": 2006,
+      "category": "tech",
+      "description": "Модель предоставления вычислительных ресурсов и сервисов через интернет."
+    },
+    {
+      "id": "mobileweb",
+      "title": "Мобильный веб",
+      "year": 2007,
+      "category": "event",
+      "description": "Переход от настольного доступа к постоянному интернету на смартфонах."
+    },
+    {
+      "id": "memepepe",
+      "title": "Pepe the Frog",
+      "year": 2008,
+      "category": "meme",
+      "description": "Персонаж комикса, ставший основой множества интернет-мемов и вариаций."
+    },
+    {
+      "id": "lolcat",
+      "title": "LOLcats",
+      "year": 2005,
+      "category": "meme",
+      "description": "Ранний формат вирусных изображений животных с юмористическими подписями."
+    }
+  ],
+  "links": [
+    {
+      "source": "1c",
+      "target": "arm"
+    },
+    {
+      "source": "1c",
+      "target": "cern-world-wide-web"
+    },
+    {
+      "source": "1c",
+      "target": "microsoft"
+    },
+    {
+      "source": "1c",
+      "target": "www91"
+    },
+    {
+      "source": "2026-is-the-new-2016",
+      "target": "aiweb"
+    },
+    {
+      "source": "2026-is-the-new-2016",
+      "target": "aura-farming"
+    },
+    {
+      "source": "2026-is-the-new-2016",
+      "target": "chicken-jockey"
+    },
+    {
+      "source": "2026-is-the-new-2016",
+      "target": "great-meme-reset"
+    },
+    {
+      "source": "2gis",
+      "target": "blogger-pyra-labs"
+    },
+    {
+      "source": "2gis",
+      "target": "google"
+    },
+    {
+      "source": "2gis",
+      "target": "googlefound"
+    },
+    {
+      "source": "2gis",
+      "target": "napster"
+    },
+    {
+      "source": "2gis",
+      "target": "yandex"
+    },
+    {
+      "source": "3com",
+      "target": "adobe"
+    },
+    {
+      "source": "3com",
+      "target": "apple"
+    },
+    {
+      "source": "3com",
+      "target": "cisco-systems"
+    },
+    {
+      "source": "3com",
+      "target": "tcpip"
+    },
+    {
+      "source": "3com",
+      "target": "xerox-parc"
+    },
+    {
+      "source": "adobe",
+      "target": "dns"
+    },
+    {
+      "source": "adobe",
+      "target": "gnu-free-software-foundation"
+    },
+    {
+      "source": "adobe",
+      "target": "html"
+    },
+    {
+      "source": "adobe",
+      "target": "tcpip"
+    },
+    {
+      "source": "advice-animals",
+      "target": "cloudflare"
+    },
+    {
+      "source": "advice-animals",
+      "target": "demotivators"
+    },
+    {
+      "source": "advice-animals",
+      "target": "forever-alone"
+    },
+    {
+      "source": "advice-animals",
+      "target": "rage-comics"
+    },
+    {
+      "source": "advice-animals",
+      "target": "success-kid"
+    },
+    {
+      "source": "advice-animals",
+      "target": "whatsapp"
+    },
+    {
+      "source": "advice-animals",
+      "target": "wojak-feels-guy"
+    },
+    {
+      "source": "afftar",
+      "target": "all-your-base-are-belong-to-us"
+    },
+    {
+      "source": "afftar",
+      "target": "baidu"
+    },
+    {
+      "source": "afftar",
+      "target": "demotivators"
+    },
+    {
+      "source": "afftar",
+      "target": "preved"
+    },
+    {
+      "source": "aiweb",
+      "target": "aura-farming"
+    },
+    {
+      "source": "aiweb",
+      "target": "brainrot"
+    },
+    {
+      "source": "aiweb",
+      "target": "brat-summer"
+    },
+    {
+      "source": "aiweb",
+      "target": "brazilian-miku"
+    },
+    {
+      "source": "aiweb",
+      "target": "chatgpt"
+    },
+    {
+      "source": "aiweb",
+      "target": "chicken-jockey"
+    },
+    {
+      "source": "aiweb",
+      "target": "clanker"
+    },
+    {
+      "source": "aiweb",
+      "target": "coldplay-kiss-cam"
+    },
+    {
+      "source": "aiweb",
+      "target": "gen-z-stare"
+    },
+    {
+      "source": "aiweb",
+      "target": "great-meme-reset"
+    },
+    {
+      "source": "aiweb",
+      "target": "hawk-tuah"
+    },
+    {
+      "source": "aiweb",
+      "target": "iphone"
+    },
+    {
+      "source": "aiweb",
+      "target": "italian-brainrot"
+    },
+    {
+      "source": "aiweb",
+      "target": "moo-deng"
+    },
+    {
+      "source": "aiweb",
+      "target": "six-seven-6-7"
+    },
+    {
+      "source": "aiweb",
+      "target": "tiktok"
+    },
+    {
+      "source": "aiweb",
+      "target": "tiktok-rizz-party"
+    },
+    {
+      "source": "aiweb",
+      "target": "tralalero-tralala"
+    },
+    {
+      "source": "aiweb",
+      "target": "tung-tung-tung-sahur"
+    },
+    {
+      "source": "aiweb",
+      "target": "very-demure-very-mindful"
+    },
+    {
+      "source": "akamai",
+      "target": "cloud"
+    },
+    {
+      "source": "akamai",
+      "target": "cloudflare"
+    },
+    {
+      "source": "akamai",
+      "target": "fastly"
+    },
+    {
+      "source": "akamai",
+      "target": "google"
+    },
+    {
+      "source": "akamai",
+      "target": "googlefound"
+    },
+    {
+      "source": "akamai",
+      "target": "icann"
+    },
+    {
+      "source": "alibaba",
+      "target": "amazon"
+    },
+    {
+      "source": "alibaba",
+      "target": "baidu"
+    },
+    {
+      "source": "alibaba",
+      "target": "blogger-pyra-labs"
+    },
+    {
+      "source": "alibaba",
+      "target": "deepseek"
+    },
+    {
+      "source": "alibaba",
+      "target": "ebay"
+    },
+    {
+      "source": "alibaba",
+      "target": "googlefound"
+    },
+    {
+      "source": "alibaba",
+      "target": "napster"
+    },
+    {
+      "source": "alibaba",
+      "target": "ozon"
+    },
+    {
+      "source": "alibaba",
+      "target": "tencent"
+    },
+    {
+      "source": "alibaba",
+      "target": "wildberries"
+    },
+    {
+      "source": "all-your-base-are-belong-to-us",
+      "target": "baidu"
+    },
+    {
+      "source": "all-your-base-are-belong-to-us",
+      "target": "demotivators"
+    },
+    {
+      "source": "all-your-base-are-belong-to-us",
+      "target": "hh"
+    },
+    {
+      "source": "all-your-base-are-belong-to-us",
+      "target": "jetbrains"
+    },
+    {
+      "source": "all-your-base-are-belong-to-us",
+      "target": "leeroy-jenkins"
+    },
+    {
+      "source": "amazon",
+      "target": "anthropic"
+    },
+    {
+      "source": "amazon",
+      "target": "cloud"
+    },
+    {
+      "source": "amazon",
+      "target": "ebay"
+    },
+    {
+      "source": "amazon",
+      "target": "google"
+    },
+    {
+      "source": "amazon",
+      "target": "java-sun-microsystems"
+    },
+    {
+      "source": "amazon",
+      "target": "microsoft"
+    },
+    {
+      "source": "amazon",
+      "target": "netscape-2"
+    },
+    {
+      "source": "amazon",
+      "target": "ozon"
+    },
+    {
+      "source": "amazon",
+      "target": "w3c"
+    },
+    {
+      "source": "amazon",
+      "target": "wildberries"
+    },
+    {
+      "source": "amazon",
+      "target": "www"
+    },
+    {
+      "source": "amazon",
+      "target": "yahoo-2"
+    },
+    {
+      "source": "amogus",
+      "target": "among-us-sus"
+    },
+    {
+      "source": "amogus",
+      "target": "anthropic"
+    },
+    {
+      "source": "amogus",
+      "target": "bernie-sanders-mittens"
+    },
+    {
+      "source": "amogus",
+      "target": "bing-chilling"
+    },
+    {
+      "source": "amogus",
+      "target": "sea-shanty-wellerman"
+    },
+    {
+      "source": "among-us-sus",
+      "target": "big-chungus"
+    },
+    {
+      "source": "among-us-sus",
+      "target": "change-my-mind"
+    },
+    {
+      "source": "among-us-sus",
+      "target": "signal-foundation"
+    },
+    {
+      "source": "among-us-sus",
+      "target": "surprised-pikachu"
+    },
+    {
+      "source": "among-us-sus",
+      "target": "yanny-or-laurel"
+    },
+    {
+      "source": "android-google",
+      "target": "apple"
+    },
+    {
+      "source": "android-google",
+      "target": "apple-app-store"
+    },
+    {
+      "source": "android-google",
+      "target": "cloudflare"
+    },
+    {
+      "source": "android-google",
+      "target": "github"
+    },
+    {
+      "source": "android-google",
+      "target": "google"
+    },
+    {
+      "source": "android-google",
+      "target": "google-chrome"
+    },
+    {
+      "source": "android-google",
+      "target": "memepepe"
+    },
+    {
+      "source": "android-google",
+      "target": "qualcomm"
+    },
+    {
+      "source": "android-google",
+      "target": "rage-comics"
+    },
+    {
+      "source": "android-google",
+      "target": "samsung"
+    },
+    {
+      "source": "android-google",
+      "target": "selectel"
+    },
+    {
+      "source": "android-google",
+      "target": "trollface"
+    },
+    {
+      "source": "android-google",
+      "target": "whatsapp"
+    },
+    {
+      "source": "anthropic",
+      "target": "bernie-sanders-mittens"
+    },
+    {
+      "source": "anthropic",
+      "target": "bing-chilling"
+    },
+    {
+      "source": "anthropic",
+      "target": "deepseek"
+    },
+    {
+      "source": "anthropic",
+      "target": "google"
+    },
+    {
+      "source": "anthropic",
+      "target": "microsoft"
+    },
+    {
+      "source": "anthropic",
+      "target": "mistral-ai"
+    },
+    {
+      "source": "anthropic",
+      "target": "nvidia"
+    },
+    {
+      "source": "anthropic",
+      "target": "openai"
+    },
+    {
+      "source": "anthropic",
+      "target": "perplexity-ai"
+    },
+    {
+      "source": "anthropic",
+      "target": "sea-shanty-wellerman"
+    },
+    {
+      "source": "anthropic",
+      "target": "starlink-spacex"
+    },
+    {
+      "source": "aol",
+      "target": "cisco-systems"
+    },
+    {
+      "source": "aol",
+      "target": "ietf"
+    },
+    {
+      "source": "aol",
+      "target": "nsfnet"
+    },
+    {
+      "source": "aol",
+      "target": "qualcomm"
+    },
+    {
+      "source": "aol",
+      "target": "tcpip"
+    },
+    {
+      "source": "aol",
+      "target": "yahoo"
+    },
+    {
+      "source": "aol",
+      "target": "yahoo-2"
+    },
+    {
+      "source": "apple",
+      "target": "arm"
+    },
+    {
+      "source": "apple",
+      "target": "arpanetmail"
+    },
+    {
+      "source": "apple",
+      "target": "google"
+    },
+    {
+      "source": "apple",
+      "target": "microsoft"
+    },
+    {
+      "source": "apple",
+      "target": "qualcomm"
+    },
+    {
+      "source": "apple",
+      "target": "spotify"
+    },
+    {
+      "source": "apple",
+      "target": "tcp-ip-cerf-kahn"
+    },
+    {
+      "source": "apple",
+      "target": "xerox-parc"
+    },
+    {
+      "source": "apple-app-store",
+      "target": "github"
+    },
+    {
+      "source": "apple-app-store",
+      "target": "google"
+    },
+    {
+      "source": "apple-app-store",
+      "target": "google-chrome"
+    },
+    {
+      "source": "apple-app-store",
+      "target": "microsoft"
+    },
+    {
+      "source": "apple-app-store",
+      "target": "rage-comics"
+    },
+    {
+      "source": "apple-app-store",
+      "target": "selectel"
+    },
+    {
+      "source": "arm",
+      "target": "cern-world-wide-web"
+    },
+    {
+      "source": "arm",
+      "target": "dialup"
+    },
+    {
+      "source": "arm",
+      "target": "nvidia"
+    },
+    {
+      "source": "arm",
+      "target": "qualcomm"
+    },
+    {
+      "source": "arm",
+      "target": "samsung"
+    },
+    {
+      "source": "arpanet",
+      "target": "arpanet-bbn"
+    },
+    {
+      "source": "arpanet",
+      "target": "arpanetmail"
+    },
+    {
+      "source": "arpanet",
+      "target": "intel"
+    },
+    {
+      "source": "arpanet",
+      "target": "nsfnet"
+    },
+    {
+      "source": "arpanet",
+      "target": "proposal"
+    },
+    {
+      "source": "arpanet",
+      "target": "samsung"
+    },
+    {
+      "source": "arpanet",
+      "target": "tcp-ip-cerf-kahn"
+    },
+    {
+      "source": "arpanet",
+      "target": "tcpip"
+    },
+    {
+      "source": "arpanet",
+      "target": "xerox-parc"
+    },
+    {
+      "source": "arpanet-bbn",
+      "target": "intel"
+    },
+    {
+      "source": "arpanet-bbn",
+      "target": "nsfnet"
+    },
+    {
+      "source": "arpanet-bbn",
+      "target": "samsung"
+    },
+    {
+      "source": "arpanet-bbn",
+      "target": "xerox-parc"
+    },
+    {
+      "source": "arpanetmail",
+      "target": "dialup"
+    },
+    {
+      "source": "arpanetmail",
+      "target": "microsoft"
+    },
+    {
+      "source": "arpanetmail",
+      "target": "tcp-ip-cerf-kahn"
+    },
+    {
+      "source": "arpanetmail",
+      "target": "www"
+    },
+    {
+      "source": "arpanetmail",
+      "target": "xerox-parc"
+    },
+    {
+      "source": "aura-farming",
+      "target": "brainrot"
+    },
+    {
+      "source": "aura-farming",
+      "target": "chicken-jockey"
+    },
+    {
+      "source": "aura-farming",
+      "target": "clanker"
+    },
+    {
+      "source": "aura-farming",
+      "target": "coldplay-kiss-cam"
+    },
+    {
+      "source": "aura-farming",
+      "target": "gen-z-stare"
+    },
+    {
+      "source": "aura-farming",
+      "target": "great-meme-reset"
+    },
+    {
+      "source": "aura-farming",
+      "target": "italian-brainrot"
+    },
+    {
+      "source": "aura-farming",
+      "target": "six-seven-6-7"
+    },
+    {
+      "source": "aura-farming",
+      "target": "tralalero-tralala"
+    },
+    {
+      "source": "aura-farming",
+      "target": "tung-tung-tung-sahur"
+    },
+    {
+      "source": "avito",
+      "target": "aws"
+    },
+    {
+      "source": "avito",
+      "target": "ebay"
+    },
+    {
+      "source": "avito",
+      "target": "iphone"
+    },
+    {
+      "source": "avito",
+      "target": "spotify"
+    },
+    {
+      "source": "aws",
+      "target": "cloud"
+    },
+    {
+      "source": "aws",
+      "target": "cloudflare"
+    },
+    {
+      "source": "aws",
+      "target": "google"
+    },
+    {
+      "source": "aws",
+      "target": "microsoft"
+    },
+    {
+      "source": "aws",
+      "target": "microsoft-azure"
+    },
+    {
+      "source": "aws",
+      "target": "preved"
+    },
+    {
+      "source": "aws",
+      "target": "spotify"
+    },
+    {
+      "source": "aws",
+      "target": "svidetel"
+    },
+    {
+      "source": "aws",
+      "target": "tinkoff"
+    },
+    {
+      "source": "aws",
+      "target": "twitter"
+    },
+    {
+      "source": "aws",
+      "target": "twitter-x"
+    },
+    {
+      "source": "aws",
+      "target": "vk"
+    },
+    {
+      "source": "baby-yoda-grogu",
+      "target": "ok-boomer"
+    },
+    {
+      "source": "baby-yoda-grogu",
+      "target": "starlink-spacex"
+    },
+    {
+      "source": "baby-yoda-grogu",
+      "target": "woman-yelling-at-a-cat"
+    },
+    {
+      "source": "bad-luck-brian",
+      "target": "bytedance"
+    },
+    {
+      "source": "bad-luck-brian",
+      "target": "call-me-maybe"
+    },
+    {
+      "source": "bad-luck-brian",
+      "target": "disaster-girl"
+    },
+    {
+      "source": "bad-luck-brian",
+      "target": "gangnam-style"
+    },
+    {
+      "source": "bad-luck-brian",
+      "target": "grumpy-cat"
+    },
+    {
+      "source": "bad-luck-brian",
+      "target": "ktotakoy"
+    },
+    {
+      "source": "bad-luck-brian",
+      "target": "memegrumpy"
+    },
+    {
+      "source": "bad-luck-brian",
+      "target": "overly-attached-girlfriend"
+    },
+    {
+      "source": "bad-luck-brian",
+      "target": "success-kid"
+    },
+    {
+      "source": "badger-badger-badger",
+      "target": "dancing-baby"
+    },
+    {
+      "source": "badger-badger-badger",
+      "target": "hamster-dance"
+    },
+    {
+      "source": "badger-badger-badger",
+      "target": "myspace"
+    },
+    {
+      "source": "badger-badger-badger",
+      "target": "numa-numa"
+    },
+    {
+      "source": "badger-badger-badger",
+      "target": "nyan"
+    },
+    {
+      "source": "badger-badger-badger",
+      "target": "nyan-cat"
+    },
+    {
+      "source": "badger-badger-badger",
+      "target": "peanut-butter-jelly-time"
+    },
+    {
+      "source": "badger-badger-badger",
+      "target": "star-wars-kid"
+    },
+    {
+      "source": "badger-badger-badger",
+      "target": "the-end-of-the-world"
+    },
+    {
+      "source": "baidu",
+      "target": "bittorrent"
+    },
+    {
+      "source": "baidu",
+      "target": "demotivators"
+    },
+    {
+      "source": "baidu",
+      "target": "google"
+    },
+    {
+      "source": "baidu",
+      "target": "hh"
+    },
+    {
+      "source": "baidu",
+      "target": "jetbrains"
+    },
+    {
+      "source": "baidu",
+      "target": "tencent"
+    },
+    {
+      "source": "baidu",
+      "target": "wikipedia-wikimedia"
+    },
+    {
+      "source": "barbenheimer",
+      "target": "bluesky"
+    },
+    {
+      "source": "barbenheimer",
+      "target": "deepseek"
+    },
+    {
+      "source": "barbenheimer",
+      "target": "grimace-shake"
+    },
+    {
+      "source": "barbenheimer",
+      "target": "just-a-chill-guy"
+    },
+    {
+      "source": "barbenheimer",
+      "target": "mistral-ai"
+    },
+    {
+      "source": "barbenheimer",
+      "target": "npc-live-streams"
+    },
+    {
+      "source": "barbenheimer",
+      "target": "pedro-pascal-eating-sandwich"
+    },
+    {
+      "source": "barbenheimer",
+      "target": "rizz"
+    },
+    {
+      "source": "barbenheimer",
+      "target": "roman-empire-trend"
+    },
+    {
+      "source": "barbenheimer",
+      "target": "skibidi-toilet"
+    },
+    {
+      "source": "barbenheimer",
+      "target": "subway-surfers-split-screen"
+    },
+    {
+      "source": "barbenheimer",
+      "target": "threads-meta"
+    },
+    {
+      "source": "bernie-sanders-mittens",
+      "target": "bing-chilling"
+    },
+    {
+      "source": "bernie-sanders-mittens",
+      "target": "disaster-girl"
+    },
+    {
+      "source": "bernie-sanders-mittens",
+      "target": "hide-the-pain-harold"
+    },
+    {
+      "source": "bernie-sanders-mittens",
+      "target": "sea-shanty-wellerman"
+    },
+    {
+      "source": "bert-is-evil",
+      "target": "dancing-baby"
+    },
+    {
+      "source": "bert-is-evil",
+      "target": "dancingbaby"
+    },
+    {
+      "source": "bert-is-evil",
+      "target": "googlefound"
+    },
+    {
+      "source": "bert-is-evil",
+      "target": "hamster-dance"
+    },
+    {
+      "source": "big-chungus",
+      "target": "change-my-mind"
+    },
+    {
+      "source": "big-chungus",
+      "target": "floppa"
+    },
+    {
+      "source": "big-chungus",
+      "target": "signal-foundation"
+    },
+    {
+      "source": "big-chungus",
+      "target": "surprised-pikachu"
+    },
+    {
+      "source": "big-chungus",
+      "target": "ugandan-knuckles"
+    },
+    {
+      "source": "big-chungus",
+      "target": "yanny-or-laurel"
+    },
+    {
+      "source": "bing-chilling",
+      "target": "vine-boom"
+    },
+    {
+      "source": "bitcoin",
+      "target": "cloud"
+    },
+    {
+      "source": "bitcoin",
+      "target": "cloudflare"
+    },
+    {
+      "source": "bitcoin",
+      "target": "flash"
+    },
+    {
+      "source": "bittorrent",
+      "target": "napster"
+    },
+    {
+      "source": "bittorrent",
+      "target": "wiki"
+    },
+    {
+      "source": "bittorrent",
+      "target": "wikipedia-wikimedia"
+    },
+    {
+      "source": "blogger-pyra-labs",
+      "target": "googlefound"
+    },
+    {
+      "source": "blogger-pyra-labs",
+      "target": "napster"
+    },
+    {
+      "source": "blogger-pyra-labs",
+      "target": "salesforce"
+    },
+    {
+      "source": "bluesky",
+      "target": "deepseek"
+    },
+    {
+      "source": "bluesky",
+      "target": "grimace-shake"
+    },
+    {
+      "source": "bluesky",
+      "target": "just-a-chill-guy"
+    },
+    {
+      "source": "bluesky",
+      "target": "mastodon"
+    },
+    {
+      "source": "bluesky",
+      "target": "mistral-ai"
+    },
+    {
+      "source": "bluesky",
+      "target": "npc-live-streams"
+    },
+    {
+      "source": "bluesky",
+      "target": "pedro-pascal-eating-sandwich"
+    },
+    {
+      "source": "bluesky",
+      "target": "perplexity-ai"
+    },
+    {
+      "source": "bluesky",
+      "target": "rizz"
+    },
+    {
+      "source": "bluesky",
+      "target": "roman-empire-trend"
+    },
+    {
+      "source": "bluesky",
+      "target": "skibidi-toilet"
+    },
+    {
+      "source": "bluesky",
+      "target": "subway-surfers-split-screen"
+    },
+    {
+      "source": "bluesky",
+      "target": "threads"
+    },
+    {
+      "source": "bluesky",
+      "target": "threads-meta"
+    },
+    {
+      "source": "bluesky",
+      "target": "twitter"
+    },
+    {
+      "source": "bluesky",
+      "target": "twitter-x"
+    },
+    {
+      "source": "bottle-flip-challenge",
+      "target": "damn-daniel"
+    },
+    {
+      "source": "bottle-flip-challenge",
+      "target": "denginet"
+    },
+    {
+      "source": "bottle-flip-challenge",
+      "target": "harlem-shake"
+    },
+    {
+      "source": "bottle-flip-challenge",
+      "target": "mastodon"
+    },
+    {
+      "source": "bottle-flip-challenge",
+      "target": "roll-safe"
+    },
+    {
+      "source": "bottle-flip-challenge",
+      "target": "tiktok-bytedance"
+    },
+    {
+      "source": "bottle-flip-challenge",
+      "target": "zhdun"
+    },
+    {
+      "source": "brainrot",
+      "target": "chicken-jockey"
+    },
+    {
+      "source": "brainrot",
+      "target": "great-meme-reset"
+    },
+    {
+      "source": "brainrot",
+      "target": "six-seven-6-7"
+    },
+    {
+      "source": "brainrot",
+      "target": "tiktok-rizz-party"
+    },
+    {
+      "source": "brainrot",
+      "target": "tralalero-tralala"
+    },
+    {
+      "source": "brainrot",
+      "target": "tung-tung-tung-sahur"
+    },
+    {
+      "source": "brat-summer",
+      "target": "brazilian-miku"
+    },
+    {
+      "source": "brat-summer",
+      "target": "hawk-tuah"
+    },
+    {
+      "source": "brat-summer",
+      "target": "moo-deng"
+    },
+    {
+      "source": "brat-summer",
+      "target": "tiktok-rizz-party"
+    },
+    {
+      "source": "brat-summer",
+      "target": "very-demure-very-mindful"
+    },
+    {
+      "source": "brazilian-miku",
+      "target": "hawk-tuah"
+    },
+    {
+      "source": "brazilian-miku",
+      "target": "moo-deng"
+    },
+    {
+      "source": "brazilian-miku",
+      "target": "tiktok-rizz-party"
+    },
+    {
+      "source": "brazilian-miku",
+      "target": "very-demure-very-mindful"
+    },
+    {
+      "source": "bytedance",
+      "target": "call-me-maybe"
+    },
+    {
+      "source": "bytedance",
+      "target": "gangnam-style"
+    },
+    {
+      "source": "bytedance",
+      "target": "grumpy-cat"
+    },
+    {
+      "source": "bytedance",
+      "target": "instagram"
+    },
+    {
+      "source": "bytedance",
+      "target": "ktotakoy"
+    },
+    {
+      "source": "bytedance",
+      "target": "memegrumpy"
+    },
+    {
+      "source": "bytedance",
+      "target": "overly-attached-girlfriend"
+    },
+    {
+      "source": "bytedance",
+      "target": "snapchat"
+    },
+    {
+      "source": "bytedance",
+      "target": "tencent"
+    },
+    {
+      "source": "bytedance",
+      "target": "twitch"
+    },
+    {
+      "source": "bytedance",
+      "target": "youtube"
+    },
+    {
+      "source": "call-me-maybe",
+      "target": "gangnam-style"
+    },
+    {
+      "source": "call-me-maybe",
+      "target": "grumpy-cat"
+    },
+    {
+      "source": "call-me-maybe",
+      "target": "harlem-shake"
+    },
+    {
+      "source": "call-me-maybe",
+      "target": "ktotakoy"
+    },
+    {
+      "source": "call-me-maybe",
+      "target": "memegrumpy"
+    },
+    {
+      "source": "call-me-maybe",
+      "target": "overly-attached-girlfriend"
+    },
+    {
+      "source": "cern",
+      "target": "geocities"
+    },
+    {
+      "source": "cern",
+      "target": "www91"
+    },
+    {
+      "source": "cern",
+      "target": "yahoo"
+    },
+    {
+      "source": "cern-world-wide-web",
+      "target": "google"
+    },
+    {
+      "source": "cern-world-wide-web",
+      "target": "mosaic"
+    },
+    {
+      "source": "cern-world-wide-web",
+      "target": "netscape"
+    },
+    {
+      "source": "cern-world-wide-web",
+      "target": "netscape-2"
+    },
+    {
+      "source": "cern-world-wide-web",
+      "target": "proposal"
+    },
+    {
+      "source": "change-my-mind",
+      "target": "distracted-boyfriend"
+    },
+    {
+      "source": "change-my-mind",
+      "target": "signal-foundation"
+    },
+    {
+      "source": "chatgpt",
+      "target": "corn-kid"
+    },
+    {
+      "source": "chatgpt",
+      "target": "gentleminions"
+    },
+    {
+      "source": "chatgpt",
+      "target": "google"
+    },
+    {
+      "source": "chatgpt",
+      "target": "iphone"
+    },
+    {
+      "source": "chatgpt",
+      "target": "let-me-do-it-for-you"
+    },
+    {
+      "source": "chatgpt",
+      "target": "morbius-it-s-morbin-time"
+    },
+    {
+      "source": "chatgpt",
+      "target": "perplexity-ai"
+    },
+    {
+      "source": "chatgpt",
+      "target": "wednesday-dance"
+    },
+    {
+      "source": "chicken-jockey",
+      "target": "clanker"
+    },
+    {
+      "source": "chicken-jockey",
+      "target": "coldplay-kiss-cam"
+    },
+    {
+      "source": "chicken-jockey",
+      "target": "gen-z-stare"
+    },
+    {
+      "source": "chicken-jockey",
+      "target": "great-meme-reset"
+    },
+    {
+      "source": "chicken-jockey",
+      "target": "italian-brainrot"
+    },
+    {
+      "source": "chicken-jockey",
+      "target": "minecraft"
+    },
+    {
+      "source": "chicken-jockey",
+      "target": "six-seven-6-7"
+    },
+    {
+      "source": "chicken-jockey",
+      "target": "tralalero-tralala"
+    },
+    {
+      "source": "chicken-jockey",
+      "target": "tung-tung-tung-sahur"
+    },
+    {
+      "source": "chocolate-rain",
+      "target": "dramatic-chipmunk"
+    },
+    {
+      "source": "chocolate-rain",
+      "target": "iphone"
+    },
+    {
+      "source": "chocolate-rain",
+      "target": "keyboard-cat"
+    },
+    {
+      "source": "chocolate-rain",
+      "target": "mobileweb"
+    },
+    {
+      "source": "chocolate-rain",
+      "target": "numa-numa"
+    },
+    {
+      "source": "chocolate-rain",
+      "target": "rickroll"
+    },
+    {
+      "source": "chocolate-rain",
+      "target": "success-kid"
+    },
+    {
+      "source": "chocolate-rain",
+      "target": "upyachka"
+    },
+    {
+      "source": "cisco-systems",
+      "target": "dns"
+    },
+    {
+      "source": "cisco-systems",
+      "target": "gnu-free-software-foundation"
+    },
+    {
+      "source": "cisco-systems",
+      "target": "ietf"
+    },
+    {
+      "source": "cisco-systems",
+      "target": "juniper"
+    },
+    {
+      "source": "cisco-systems",
+      "target": "qualcomm"
+    },
+    {
+      "source": "cisco-systems",
+      "target": "tcpip"
+    },
+    {
+      "source": "cloud",
+      "target": "cloudflare"
+    },
+    {
+      "source": "cloud",
+      "target": "fastly"
+    },
+    {
+      "source": "cloud",
+      "target": "flash"
+    },
+    {
+      "source": "cloud",
+      "target": "microsoft-azure"
+    },
+    {
+      "source": "cloud",
+      "target": "nginx"
+    },
+    {
+      "source": "cloud",
+      "target": "selectel"
+    },
+    {
+      "source": "cloudflare",
+      "target": "fastly"
+    },
+    {
+      "source": "cloudflare",
+      "target": "forever-alone"
+    },
+    {
+      "source": "cloudflare",
+      "target": "nginx"
+    },
+    {
+      "source": "cloudflare",
+      "target": "whatsapp"
+    },
+    {
+      "source": "cloudflare",
+      "target": "wojak-feels-guy"
+    },
+    {
+      "source": "coffin-dance",
+      "target": "floppa"
+    },
+    {
+      "source": "coffin-dance",
+      "target": "grib"
+    },
+    {
+      "source": "coffin-dance",
+      "target": "starlink-spacex"
+    },
+    {
+      "source": "corn-kid",
+      "target": "gentleminions"
+    },
+    {
+      "source": "corn-kid",
+      "target": "let-me-do-it-for-you"
+    },
+    {
+      "source": "corn-kid",
+      "target": "morbius-it-s-morbin-time"
+    },
+    {
+      "source": "corn-kid",
+      "target": "wednesday-dance"
+    },
+    {
+      "source": "damn-daniel",
+      "target": "denginet"
+    },
+    {
+      "source": "damn-daniel",
+      "target": "mastodon"
+    },
+    {
+      "source": "damn-daniel",
+      "target": "roll-safe"
+    },
+    {
+      "source": "damn-daniel",
+      "target": "what-are-those"
+    },
+    {
+      "source": "damn-daniel",
+      "target": "zhdun"
+    },
+    {
+      "source": "dancing-baby",
+      "target": "dancingbaby"
+    },
+    {
+      "source": "dancing-baby",
+      "target": "godwin-s-law"
+    },
+    {
+      "source": "dancing-baby",
+      "target": "hamster-dance"
+    },
+    {
+      "source": "dancing-baby",
+      "target": "left-shark"
+    },
+    {
+      "source": "dancing-baby",
+      "target": "olbansky"
+    },
+    {
+      "source": "dancing-baby",
+      "target": "spacejam"
+    },
+    {
+      "source": "dancingbaby",
+      "target": "flash"
+    },
+    {
+      "source": "dancingbaby",
+      "target": "hamster-dance"
+    },
+    {
+      "source": "dancingbaby",
+      "target": "left-shark"
+    },
+    {
+      "source": "dancingbaby",
+      "target": "spacejam"
+    },
+    {
+      "source": "deepseek",
+      "target": "mistral-ai"
+    },
+    {
+      "source": "deepseek",
+      "target": "openai"
+    },
+    {
+      "source": "deepseek",
+      "target": "threads-meta"
+    },
+    {
+      "source": "demotivators",
+      "target": "svidetel"
+    },
+    {
+      "source": "denginet",
+      "target": "mastodon"
+    },
+    {
+      "source": "dialup",
+      "target": "godwin-s-law"
+    },
+    {
+      "source": "dialup",
+      "target": "html"
+    },
+    {
+      "source": "dialup",
+      "target": "olbansky"
+    },
+    {
+      "source": "dialup",
+      "target": "www"
+    },
+    {
+      "source": "disaster-girl",
+      "target": "hide-the-pain-harold"
+    },
+    {
+      "source": "disaster-girl",
+      "target": "leeroy-jenkins"
+    },
+    {
+      "source": "disaster-girl",
+      "target": "lolcat"
+    },
+    {
+      "source": "disaster-girl",
+      "target": "pepe-the-frog"
+    },
+    {
+      "source": "disaster-girl",
+      "target": "preved"
+    },
+    {
+      "source": "disaster-girl",
+      "target": "svidetel"
+    },
+    {
+      "source": "disaster-girl",
+      "target": "this-is-fine"
+    },
+    {
+      "source": "disaster-girl",
+      "target": "yt"
+    },
+    {
+      "source": "discord",
+      "target": "distracted-boyfriend"
+    },
+    {
+      "source": "discord",
+      "target": "left-shark"
+    },
+    {
+      "source": "discord",
+      "target": "let-s-encrypt"
+    },
+    {
+      "source": "discord",
+      "target": "mastodon"
+    },
+    {
+      "source": "discord",
+      "target": "minecraft"
+    },
+    {
+      "source": "discord",
+      "target": "mobileweb"
+    },
+    {
+      "source": "discord",
+      "target": "openai"
+    },
+    {
+      "source": "discord",
+      "target": "reddit"
+    },
+    {
+      "source": "discord",
+      "target": "skype"
+    },
+    {
+      "source": "discord",
+      "target": "slack"
+    },
+    {
+      "source": "discord",
+      "target": "telegram"
+    },
+    {
+      "source": "discord",
+      "target": "the-dress"
+    },
+    {
+      "source": "discord",
+      "target": "tiktok-bytedance"
+    },
+    {
+      "source": "discord",
+      "target": "twitch"
+    },
+    {
+      "source": "discord",
+      "target": "what-are-those"
+    },
+    {
+      "source": "distracted-boyfriend",
+      "target": "expanding-brain"
+    },
+    {
+      "source": "distracted-boyfriend",
+      "target": "left-shark"
+    },
+    {
+      "source": "distracted-boyfriend",
+      "target": "let-s-encrypt"
+    },
+    {
+      "source": "distracted-boyfriend",
+      "target": "openai"
+    },
+    {
+      "source": "distracted-boyfriend",
+      "target": "roll-safe"
+    },
+    {
+      "source": "distracted-boyfriend",
+      "target": "the-dress"
+    },
+    {
+      "source": "distracted-boyfriend",
+      "target": "what-are-those"
+    },
+    {
+      "source": "dns",
+      "target": "gnu-free-software-foundation"
+    },
+    {
+      "source": "dns",
+      "target": "icann"
+    },
+    {
+      "source": "dns",
+      "target": "tcpip"
+    },
+    {
+      "source": "dns",
+      "target": "yandex"
+    },
+    {
+      "source": "docker",
+      "target": "harlem-shake"
+    },
+    {
+      "source": "docker",
+      "target": "kubernetes"
+    },
+    {
+      "source": "docker",
+      "target": "slack"
+    },
+    {
+      "source": "docker",
+      "target": "telegram"
+    },
+    {
+      "source": "docker",
+      "target": "this-is-fine"
+    },
+    {
+      "source": "docker",
+      "target": "what-does-the-fox-say"
+    },
+    {
+      "source": "doge",
+      "target": "double-rainbow"
+    },
+    {
+      "source": "doge",
+      "target": "instagram"
+    },
+    {
+      "source": "doge",
+      "target": "just-a-chill-guy"
+    },
+    {
+      "source": "doge",
+      "target": "let-me-do-it-for-you"
+    },
+    {
+      "source": "doge",
+      "target": "memegrumpy"
+    },
+    {
+      "source": "doge",
+      "target": "memepepe"
+    },
+    {
+      "source": "doge",
+      "target": "microsoft-azure"
+    },
+    {
+      "source": "doge",
+      "target": "natash"
+    },
+    {
+      "source": "doge",
+      "target": "nichosi"
+    },
+    {
+      "source": "doge",
+      "target": "pinterest"
+    },
+    {
+      "source": "doge",
+      "target": "sova"
+    },
+    {
+      "source": "doge",
+      "target": "stripe"
+    },
+    {
+      "source": "doge",
+      "target": "youtube"
+    },
+    {
+      "source": "double-rainbow",
+      "target": "dramatic-chipmunk"
+    },
+    {
+      "source": "double-rainbow",
+      "target": "instagram"
+    },
+    {
+      "source": "double-rainbow",
+      "target": "natash"
+    },
+    {
+      "source": "double-rainbow",
+      "target": "nichosi"
+    },
+    {
+      "source": "double-rainbow",
+      "target": "nyan"
+    },
+    {
+      "source": "double-rainbow",
+      "target": "nyan-cat"
+    },
+    {
+      "source": "double-rainbow",
+      "target": "sova"
+    },
+    {
+      "source": "dramatic-chipmunk",
+      "target": "iphone"
+    },
+    {
+      "source": "dramatic-chipmunk",
+      "target": "keyboard-cat"
+    },
+    {
+      "source": "dramatic-chipmunk",
+      "target": "rickroll"
+    },
+    {
+      "source": "dramatic-chipmunk",
+      "target": "star-wars-kid"
+    },
+    {
+      "source": "dramatic-chipmunk",
+      "target": "success-kid"
+    },
+    {
+      "source": "dramatic-chipmunk",
+      "target": "surprised-pikachu"
+    },
+    {
+      "source": "dramatic-chipmunk",
+      "target": "upyachka"
+    },
+    {
+      "source": "ebay",
+      "target": "ie"
+    },
+    {
+      "source": "ebay",
+      "target": "java-sun-microsystems"
+    },
+    {
+      "source": "ebay",
+      "target": "juniper"
+    },
+    {
+      "source": "ebay",
+      "target": "paypal"
+    },
+    {
+      "source": "ebay",
+      "target": "rambler"
+    },
+    {
+      "source": "ebay",
+      "target": "webrings"
+    },
+    {
+      "source": "ebay",
+      "target": "www"
+    },
+    {
+      "source": "ericsson",
+      "target": "intel"
+    },
+    {
+      "source": "ericsson",
+      "target": "kilroy-was-here"
+    },
+    {
+      "source": "ericsson",
+      "target": "nokia"
+    },
+    {
+      "source": "ericsson",
+      "target": "qualcomm"
+    },
+    {
+      "source": "expanding-brain",
+      "target": "mastodon"
+    },
+    {
+      "source": "expanding-brain",
+      "target": "mocking-spongebob"
+    },
+    {
+      "source": "expanding-brain",
+      "target": "roll-safe"
+    },
+    {
+      "source": "expanding-brain",
+      "target": "salt-bae"
+    },
+    {
+      "source": "expanding-brain",
+      "target": "stonks"
+    },
+    {
+      "source": "expanding-brain",
+      "target": "ugandan-knuckles"
+    },
+    {
+      "source": "expanding-brain",
+      "target": "vzhuh"
+    },
+    {
+      "source": "facebook",
+      "target": "fb"
+    },
+    {
+      "source": "facebook",
+      "target": "instagram"
+    },
+    {
+      "source": "facebook",
+      "target": "myspace"
+    },
+    {
+      "source": "facebook",
+      "target": "twitter"
+    },
+    {
+      "source": "facebook",
+      "target": "twitter-x"
+    },
+    {
+      "source": "facebook",
+      "target": "vk"
+    },
+    {
+      "source": "facebook",
+      "target": "web2"
+    },
+    {
+      "source": "facebook-meta",
+      "target": "fb"
+    },
+    {
+      "source": "facebook-meta",
+      "target": "instagram"
+    },
+    {
+      "source": "facebook-meta",
+      "target": "mozilla-foundation-firefox"
+    },
+    {
+      "source": "facebook-meta",
+      "target": "myspace"
+    },
+    {
+      "source": "facebook-meta",
+      "target": "nginx"
+    },
+    {
+      "source": "facebook-meta",
+      "target": "reddit"
+    },
+    {
+      "source": "facebook-meta",
+      "target": "skype"
+    },
+    {
+      "source": "facebook-meta",
+      "target": "tiktok"
+    },
+    {
+      "source": "facebook-meta",
+      "target": "twitter"
+    },
+    {
+      "source": "facebook-meta",
+      "target": "twitter-x"
+    },
+    {
+      "source": "facebook-meta",
+      "target": "vk"
+    },
+    {
+      "source": "facebook-meta",
+      "target": "web2"
+    },
+    {
+      "source": "facebook-meta",
+      "target": "wildberries"
+    },
+    {
+      "source": "facebook-meta",
+      "target": "youtube"
+    },
+    {
+      "source": "fastly",
+      "target": "hide-the-pain-harold"
+    },
+    {
+      "source": "fastly",
+      "target": "snapchat"
+    },
+    {
+      "source": "fastly",
+      "target": "twitch"
+    },
+    {
+      "source": "fb",
+      "target": "nginx"
+    },
+    {
+      "source": "fb",
+      "target": "numa-numa"
+    },
+    {
+      "source": "fb",
+      "target": "web2"
+    },
+    {
+      "source": "fb",
+      "target": "wildberries"
+    },
+    {
+      "source": "fb",
+      "target": "yt"
+    },
+    {
+      "source": "fiasko",
+      "target": "hide-the-pain-harold"
+    },
+    {
+      "source": "fiasko",
+      "target": "is-this-a-pigeon"
+    },
+    {
+      "source": "fiasko",
+      "target": "snapchat"
+    },
+    {
+      "source": "fiasko",
+      "target": "sova"
+    },
+    {
+      "source": "flash",
+      "target": "icq"
+    },
+    {
+      "source": "flash",
+      "target": "ie"
+    },
+    {
+      "source": "flash",
+      "target": "lolcat"
+    },
+    {
+      "source": "flash",
+      "target": "spacejam"
+    },
+    {
+      "source": "flash",
+      "target": "webrings"
+    },
+    {
+      "source": "floppa",
+      "target": "grib"
+    },
+    {
+      "source": "floppa",
+      "target": "starlink-spacex"
+    },
+    {
+      "source": "forever-alone",
+      "target": "trollface"
+    },
+    {
+      "source": "forever-alone",
+      "target": "wojak-feels-guy"
+    },
+    {
+      "source": "gangnam-style",
+      "target": "harlem-shake"
+    },
+    {
+      "source": "gangnam-style",
+      "target": "what-does-the-fox-say"
+    },
+    {
+      "source": "gen-z-stare",
+      "target": "ok-boomer"
+    },
+    {
+      "source": "gentleminions",
+      "target": "let-me-do-it-for-you"
+    },
+    {
+      "source": "gentleminions",
+      "target": "morbius-it-s-morbin-time"
+    },
+    {
+      "source": "gentleminions",
+      "target": "tiktok"
+    },
+    {
+      "source": "gentleminions",
+      "target": "wednesday-dance"
+    },
+    {
+      "source": "geocities",
+      "target": "spacejam"
+    },
+    {
+      "source": "geocities",
+      "target": "w3c"
+    },
+    {
+      "source": "geocities",
+      "target": "yahoo"
+    },
+    {
+      "source": "github",
+      "target": "jetbrains"
+    },
+    {
+      "source": "github",
+      "target": "rage-comics"
+    },
+    {
+      "source": "gnu-free-software-foundation",
+      "target": "tcpip"
+    },
+    {
+      "source": "godwin-s-law",
+      "target": "kilroy-was-here"
+    },
+    {
+      "source": "godwin-s-law",
+      "target": "olbansky"
+    },
+    {
+      "source": "google",
+      "target": "googlefound"
+    },
+    {
+      "source": "google",
+      "target": "icann"
+    },
+    {
+      "source": "google",
+      "target": "jetbrains"
+    },
+    {
+      "source": "google",
+      "target": "kaspersky"
+    },
+    {
+      "source": "google",
+      "target": "mailru"
+    },
+    {
+      "source": "google",
+      "target": "microsoft"
+    },
+    {
+      "source": "google",
+      "target": "microsoft-azure"
+    },
+    {
+      "source": "google",
+      "target": "mistral-ai"
+    },
+    {
+      "source": "google",
+      "target": "netscape"
+    },
+    {
+      "source": "google",
+      "target": "openai"
+    },
+    {
+      "source": "google",
+      "target": "ozon"
+    },
+    {
+      "source": "google",
+      "target": "paypal"
+    },
+    {
+      "source": "google",
+      "target": "perplexity-ai"
+    },
+    {
+      "source": "google",
+      "target": "pinterest"
+    },
+    {
+      "source": "google",
+      "target": "rambler"
+    },
+    {
+      "source": "google",
+      "target": "samsung"
+    },
+    {
+      "source": "google",
+      "target": "selectel"
+    },
+    {
+      "source": "google",
+      "target": "tencent"
+    },
+    {
+      "source": "google",
+      "target": "wiki"
+    },
+    {
+      "source": "google",
+      "target": "yahoo"
+    },
+    {
+      "source": "google",
+      "target": "yahoo-2"
+    },
+    {
+      "source": "google",
+      "target": "yandex"
+    },
+    {
+      "source": "google",
+      "target": "youtube"
+    },
+    {
+      "source": "google",
+      "target": "zoom"
+    },
+    {
+      "source": "google-chrome",
+      "target": "rage-comics"
+    },
+    {
+      "source": "googlefound",
+      "target": "googlehome"
+    },
+    {
+      "source": "googlefound",
+      "target": "hamster-dance"
+    },
+    {
+      "source": "googlefound",
+      "target": "icann"
+    },
+    {
+      "source": "googlefound",
+      "target": "kaspersky"
+    },
+    {
+      "source": "googlefound",
+      "target": "mailru"
+    },
+    {
+      "source": "googlefound",
+      "target": "mosaic"
+    },
+    {
+      "source": "googlefound",
+      "target": "napster"
+    },
+    {
+      "source": "googlefound",
+      "target": "ozon"
+    },
+    {
+      "source": "googlefound",
+      "target": "paypal"
+    },
+    {
+      "source": "googlefound",
+      "target": "salesforce"
+    },
+    {
+      "source": "googlefound",
+      "target": "tencent"
+    },
+    {
+      "source": "googlefound",
+      "target": "w3c"
+    },
+    {
+      "source": "googlefound",
+      "target": "yandex"
+    },
+    {
+      "source": "googlehome",
+      "target": "spacejam"
+    },
+    {
+      "source": "googlehome",
+      "target": "wiki"
+    },
+    {
+      "source": "grib",
+      "target": "starlink-spacex"
+    },
+    {
+      "source": "grimace-shake",
+      "target": "just-a-chill-guy"
+    },
+    {
+      "source": "grimace-shake",
+      "target": "npc-live-streams"
+    },
+    {
+      "source": "grimace-shake",
+      "target": "pedro-pascal-eating-sandwich"
+    },
+    {
+      "source": "grimace-shake",
+      "target": "rizz"
+    },
+    {
+      "source": "grimace-shake",
+      "target": "roman-empire-trend"
+    },
+    {
+      "source": "grimace-shake",
+      "target": "skibidi-toilet"
+    },
+    {
+      "source": "grimace-shake",
+      "target": "subway-surfers-split-screen"
+    },
+    {
+      "source": "grumpy-cat",
+      "target": "keyboard-cat"
+    },
+    {
+      "source": "grumpy-cat",
+      "target": "moo-deng"
+    },
+    {
+      "source": "hamster-dance",
+      "target": "peanut-butter-jelly-time"
+    },
+    {
+      "source": "harlem-shake",
+      "target": "slack"
+    },
+    {
+      "source": "harlem-shake",
+      "target": "telegram"
+    },
+    {
+      "source": "harlem-shake",
+      "target": "this-is-fine"
+    },
+    {
+      "source": "harlem-shake",
+      "target": "vine-boom"
+    },
+    {
+      "source": "harlem-shake",
+      "target": "what-does-the-fox-say"
+    },
+    {
+      "source": "hh",
+      "target": "jetbrains"
+    },
+    {
+      "source": "hide-the-pain-harold",
+      "target": "is-this-a-pigeon"
+    },
+    {
+      "source": "hide-the-pain-harold",
+      "target": "nyan"
+    },
+    {
+      "source": "hide-the-pain-harold",
+      "target": "nyan-cat"
+    },
+    {
+      "source": "hide-the-pain-harold",
+      "target": "overly-attached-girlfriend"
+    },
+    {
+      "source": "hide-the-pain-harold",
+      "target": "snapchat"
+    },
+    {
+      "source": "hide-the-pain-harold",
+      "target": "tebowing"
+    },
+    {
+      "source": "hide-the-pain-harold",
+      "target": "twitch"
+    },
+    {
+      "source": "hide-the-pain-harold",
+      "target": "zoom"
+    },
+    {
+      "source": "html",
+      "target": "www"
+    },
+    {
+      "source": "html",
+      "target": "www91"
+    },
+    {
+      "source": "icann",
+      "target": "ietf"
+    },
+    {
+      "source": "icann",
+      "target": "mailru"
+    },
+    {
+      "source": "icann",
+      "target": "ozon"
+    },
+    {
+      "source": "icann",
+      "target": "paypal"
+    },
+    {
+      "source": "icann",
+      "target": "tencent"
+    },
+    {
+      "source": "icq",
+      "target": "ie"
+    },
+    {
+      "source": "icq",
+      "target": "spacejam"
+    },
+    {
+      "source": "ie",
+      "target": "java-sun-microsystems"
+    },
+    {
+      "source": "ie",
+      "target": "ncsa-mosaic"
+    },
+    {
+      "source": "ie",
+      "target": "netscape"
+    },
+    {
+      "source": "ie",
+      "target": "netscape-2"
+    },
+    {
+      "source": "ie",
+      "target": "webrings"
+    },
+    {
+      "source": "ietf",
+      "target": "nsfnet"
+    },
+    {
+      "source": "ietf",
+      "target": "tcp-ip-cerf-kahn"
+    },
+    {
+      "source": "ietf",
+      "target": "tcpip"
+    },
+    {
+      "source": "instagram",
+      "target": "iphone"
+    },
+    {
+      "source": "instagram",
+      "target": "microsoft-azure"
+    },
+    {
+      "source": "instagram",
+      "target": "natash"
+    },
+    {
+      "source": "instagram",
+      "target": "nichosi"
+    },
+    {
+      "source": "instagram",
+      "target": "pinterest"
+    },
+    {
+      "source": "instagram",
+      "target": "snapchat"
+    },
+    {
+      "source": "instagram",
+      "target": "sova"
+    },
+    {
+      "source": "instagram",
+      "target": "stripe"
+    },
+    {
+      "source": "instagram",
+      "target": "tiktok"
+    },
+    {
+      "source": "intel",
+      "target": "kilroy-was-here"
+    },
+    {
+      "source": "intel",
+      "target": "microsoft"
+    },
+    {
+      "source": "intel",
+      "target": "nokia"
+    },
+    {
+      "source": "intel",
+      "target": "nvidia"
+    },
+    {
+      "source": "intel",
+      "target": "nvidia-cuda"
+    },
+    {
+      "source": "intel",
+      "target": "samsung"
+    },
+    {
+      "source": "iphone",
+      "target": "keyboard-cat"
+    },
+    {
+      "source": "iphone",
+      "target": "mobileweb"
+    },
+    {
+      "source": "iphone",
+      "target": "rickroll"
+    },
+    {
+      "source": "iphone",
+      "target": "success-kid"
+    },
+    {
+      "source": "iphone",
+      "target": "upyachka"
+    },
+    {
+      "source": "iphone",
+      "target": "yt"
+    },
+    {
+      "source": "is-this-a-pigeon",
+      "target": "nyan"
+    },
+    {
+      "source": "is-this-a-pigeon",
+      "target": "nyan-cat"
+    },
+    {
+      "source": "is-this-a-pigeon",
+      "target": "snapchat"
+    },
+    {
+      "source": "is-this-a-pigeon",
+      "target": "surprised-pikachu"
+    },
+    {
+      "source": "is-this-a-pigeon",
+      "target": "tebowing"
+    },
+    {
+      "source": "italian-brainrot",
+      "target": "six-seven-6-7"
+    },
+    {
+      "source": "italian-brainrot",
+      "target": "skibidi-toilet"
+    },
+    {
+      "source": "italian-brainrot",
+      "target": "tralalero-tralala"
+    },
+    {
+      "source": "italian-brainrot",
+      "target": "tung-tung-tung-sahur"
+    },
+    {
+      "source": "jetbrains",
+      "target": "microsoft"
+    },
+    {
+      "source": "juniper",
+      "target": "rambler"
+    },
+    {
+      "source": "juniper",
+      "target": "spacejam"
+    },
+    {
+      "source": "kaspersky",
+      "target": "microsoft"
+    },
+    {
+      "source": "kaspersky",
+      "target": "yandex"
+    },
+    {
+      "source": "keyboard-cat",
+      "target": "nyan"
+    },
+    {
+      "source": "keyboard-cat",
+      "target": "nyan-cat"
+    },
+    {
+      "source": "kilroy-was-here",
+      "target": "nokia"
+    },
+    {
+      "source": "kilroy-was-here",
+      "target": "olbansky"
+    },
+    {
+      "source": "kubernetes",
+      "target": "redhat"
+    },
+    {
+      "source": "kubernetes",
+      "target": "slack"
+    },
+    {
+      "source": "kubernetes",
+      "target": "vine-boom"
+    },
+    {
+      "source": "leeroy-jenkins",
+      "target": "lolcat"
+    },
+    {
+      "source": "leeroy-jenkins",
+      "target": "pepe-the-frog"
+    },
+    {
+      "source": "leeroy-jenkins",
+      "target": "yt"
+    },
+    {
+      "source": "left-shark",
+      "target": "the-dress"
+    },
+    {
+      "source": "left-shark",
+      "target": "what-are-those"
+    },
+    {
+      "source": "let-s-encrypt",
+      "target": "openai"
+    },
+    {
+      "source": "lolcat",
+      "target": "memepepe"
+    },
+    {
+      "source": "lolcat",
+      "target": "yt"
+    },
+    {
+      "source": "mailru",
+      "target": "rambler"
+    },
+    {
+      "source": "mailru",
+      "target": "vk"
+    },
+    {
+      "source": "mailru",
+      "target": "yandex"
+    },
+    {
+      "source": "mastodon",
+      "target": "mocking-spongebob"
+    },
+    {
+      "source": "mastodon",
+      "target": "roll-safe"
+    },
+    {
+      "source": "mastodon",
+      "target": "salt-bae"
+    },
+    {
+      "source": "mastodon",
+      "target": "signal-foundation"
+    },
+    {
+      "source": "mastodon",
+      "target": "stonks"
+    },
+    {
+      "source": "mastodon",
+      "target": "threads"
+    },
+    {
+      "source": "mastodon",
+      "target": "threads-meta"
+    },
+    {
+      "source": "mastodon",
+      "target": "tiktok"
+    },
+    {
+      "source": "mastodon",
+      "target": "tiktok-bytedance"
+    },
+    {
+      "source": "mastodon",
+      "target": "twitter-x"
+    },
+    {
+      "source": "mastodon",
+      "target": "ugandan-knuckles"
+    },
+    {
+      "source": "mastodon",
+      "target": "vzhuh"
+    },
+    {
+      "source": "mastodon",
+      "target": "zhdun"
+    },
+    {
+      "source": "memegrumpy",
+      "target": "moo-deng"
+    },
+    {
+      "source": "memegrumpy",
+      "target": "nyan"
+    },
+    {
+      "source": "memepepe",
+      "target": "rage-comics"
+    },
+    {
+      "source": "memepepe",
+      "target": "trollface"
+    },
+    {
+      "source": "microsoft",
+      "target": "netscape"
+    },
+    {
+      "source": "microsoft",
+      "target": "netscape-2"
+    },
+    {
+      "source": "microsoft",
+      "target": "openai"
+    },
+    {
+      "source": "microsoft",
+      "target": "salesforce"
+    },
+    {
+      "source": "microsoft",
+      "target": "selectel"
+    },
+    {
+      "source": "microsoft",
+      "target": "slack"
+    },
+    {
+      "source": "microsoft",
+      "target": "tcp-ip-cerf-kahn"
+    },
+    {
+      "source": "microsoft",
+      "target": "xerox-parc"
+    },
+    {
+      "source": "microsoft-azure",
+      "target": "pinterest"
+    },
+    {
+      "source": "microsoft-azure",
+      "target": "selectel"
+    },
+    {
+      "source": "microsoft-azure",
+      "target": "stripe"
+    },
+    {
+      "source": "minecraft",
+      "target": "snapchat"
+    },
+    {
+      "source": "minecraft",
+      "target": "threads"
+    },
+    {
+      "source": "minecraft",
+      "target": "tiktok"
+    },
+    {
+      "source": "minecraft",
+      "target": "twitter"
+    },
+    {
+      "source": "minecraft",
+      "target": "youtube"
+    },
+    {
+      "source": "mistral-ai",
+      "target": "openai"
+    },
+    {
+      "source": "mobileweb",
+      "target": "tiktok"
+    },
+    {
+      "source": "mobileweb",
+      "target": "yt"
+    },
+    {
+      "source": "mocking-spongebob",
+      "target": "salt-bae"
+    },
+    {
+      "source": "mocking-spongebob",
+      "target": "stonks"
+    },
+    {
+      "source": "mocking-spongebob",
+      "target": "surprised-pikachu"
+    },
+    {
+      "source": "mocking-spongebob",
+      "target": "ugandan-knuckles"
+    },
+    {
+      "source": "mocking-spongebob",
+      "target": "vzhuh"
+    },
+    {
+      "source": "mosaic",
+      "target": "ncsa-mosaic"
+    },
+    {
+      "source": "mosaic",
+      "target": "netscape"
+    },
+    {
+      "source": "mosaic",
+      "target": "netscape-2"
+    },
+    {
+      "source": "mosaic",
+      "target": "nvidia"
+    },
+    {
+      "source": "mosaic",
+      "target": "nvidia-cuda"
+    },
+    {
+      "source": "mosaic",
+      "target": "proposal"
+    },
+    {
+      "source": "mosaic",
+      "target": "redhat"
+    },
+    {
+      "source": "mosaic",
+      "target": "w3c"
+    },
+    {
+      "source": "mosaic",
+      "target": "www"
+    },
+    {
+      "source": "mosaic",
+      "target": "www91"
+    },
+    {
+      "source": "mozilla-foundation-firefox",
+      "target": "myspace"
+    },
+    {
+      "source": "mozilla-foundation-firefox",
+      "target": "netscape"
+    },
+    {
+      "source": "mozilla-foundation-firefox",
+      "target": "netscape-2"
+    },
+    {
+      "source": "mozilla-foundation-firefox",
+      "target": "skype"
+    },
+    {
+      "source": "myspace",
+      "target": "peanut-butter-jelly-time"
+    },
+    {
+      "source": "myspace",
+      "target": "skype"
+    },
+    {
+      "source": "myspace",
+      "target": "star-wars-kid"
+    },
+    {
+      "source": "myspace",
+      "target": "the-end-of-the-world"
+    },
+    {
+      "source": "myspace",
+      "target": "twitter"
+    },
+    {
+      "source": "myspace",
+      "target": "wiki"
+    },
+    {
+      "source": "napster",
+      "target": "salesforce"
+    },
+    {
+      "source": "napster",
+      "target": "spotify"
+    },
+    {
+      "source": "ncsa-mosaic",
+      "target": "netscape"
+    },
+    {
+      "source": "ncsa-mosaic",
+      "target": "netscape-2"
+    },
+    {
+      "source": "ncsa-mosaic",
+      "target": "nvidia"
+    },
+    {
+      "source": "ncsa-mosaic",
+      "target": "nvidia-cuda"
+    },
+    {
+      "source": "ncsa-mosaic",
+      "target": "redhat"
+    },
+    {
+      "source": "netscape",
+      "target": "w3c"
+    },
+    {
+      "source": "netscape",
+      "target": "webrings"
+    },
+    {
+      "source": "netscape-2",
+      "target": "w3c"
+    },
+    {
+      "source": "netscape-2",
+      "target": "yahoo-2"
+    },
+    {
+      "source": "nginx",
+      "target": "wildberries"
+    },
+    {
+      "source": "nokia",
+      "target": "qualcomm"
+    },
+    {
+      "source": "npc-live-streams",
+      "target": "tiktok"
+    },
+    {
+      "source": "nsfnet",
+      "target": "tcpip"
+    },
+    {
+      "source": "numa-numa",
+      "target": "star-wars-kid"
+    },
+    {
+      "source": "numa-numa",
+      "target": "the-end-of-the-world"
+    },
+    {
+      "source": "nvidia",
+      "target": "nvidia-cuda"
+    },
+    {
+      "source": "nvidia",
+      "target": "openai"
+    },
+    {
+      "source": "nvidia-cuda",
+      "target": "redhat"
+    },
+    {
+      "source": "nyan",
+      "target": "snapchat"
+    },
+    {
+      "source": "nyan",
+      "target": "youtube"
+    },
+    {
+      "source": "nyan-cat",
+      "target": "snapchat"
+    },
+    {
+      "source": "ok-boomer",
+      "target": "starlink-spacex"
+    },
+    {
+      "source": "ok-boomer",
+      "target": "woman-yelling-at-a-cat"
+    },
+    {
+      "source": "olbansky",
+      "target": "preved"
+    },
+    {
+      "source": "olbansky",
+      "target": "upyachka"
+    },
+    {
+      "source": "openai",
+      "target": "perplexity-ai"
+    },
+    {
+      "source": "overly-attached-girlfriend",
+      "target": "success-kid"
+    },
+    {
+      "source": "ozon",
+      "target": "wildberries"
+    },
+    {
+      "source": "paypal",
+      "target": "stripe"
+    },
+    {
+      "source": "peanut-butter-jelly-time",
+      "target": "star-wars-kid"
+    },
+    {
+      "source": "peanut-butter-jelly-time",
+      "target": "the-end-of-the-world"
+    },
+    {
+      "source": "pepe-the-frog",
+      "target": "yt"
+    },
+    {
+      "source": "preved",
+      "target": "spotify"
+    },
+    {
+      "source": "preved",
+      "target": "svidetel"
+    },
+    {
+      "source": "preved",
+      "target": "tinkoff"
+    },
+    {
+      "source": "preved",
+      "target": "twitter-x"
+    },
+    {
+      "source": "preved",
+      "target": "upyachka"
+    },
+    {
+      "source": "preved",
+      "target": "vk"
+    },
+    {
+      "source": "proposal",
+      "target": "tcpip"
+    },
+    {
+      "source": "proposal",
+      "target": "www"
+    },
+    {
+      "source": "proposal",
+      "target": "www91"
+    },
+    {
+      "source": "qualcomm",
+      "target": "samsung"
+    },
+    {
+      "source": "qualcomm",
+      "target": "tcpip"
+    },
+    {
+      "source": "rage-comics",
+      "target": "selectel"
+    },
+    {
+      "source": "rage-comics",
+      "target": "trollface"
+    },
+    {
+      "source": "rage-comics",
+      "target": "wojak-feels-guy"
+    },
+    {
+      "source": "rambler",
+      "target": "spacejam"
+    },
+    {
+      "source": "rambler",
+      "target": "yandex"
+    },
+    {
+      "source": "reddit",
+      "target": "twitter"
+    },
+    {
+      "source": "reddit",
+      "target": "web2"
+    },
+    {
+      "source": "reddit",
+      "target": "youtube"
+    },
+    {
+      "source": "reddit",
+      "target": "yt"
+    },
+    {
+      "source": "rickroll",
+      "target": "youtube"
+    },
+    {
+      "source": "rizz",
+      "target": "skibidi-toilet"
+    },
+    {
+      "source": "rizz",
+      "target": "tiktok-rizz-party"
+    },
+    {
+      "source": "roman-empire-trend",
+      "target": "tiktok"
+    },
+    {
+      "source": "samsung",
+      "target": "xerox-parc"
+    },
+    {
+      "source": "sea-shanty-wellerman",
+      "target": "tiktok"
+    },
+    {
+      "source": "signal-foundation",
+      "target": "starlink-spacex"
+    },
+    {
+      "source": "signal-foundation",
+      "target": "surprised-pikachu"
+    },
+    {
+      "source": "signal-foundation",
+      "target": "telegram"
+    },
+    {
+      "source": "signal-foundation",
+      "target": "whatsapp"
+    },
+    {
+      "source": "signal-foundation",
+      "target": "yanny-or-laurel"
+    },
+    {
+      "source": "skype",
+      "target": "zoom"
+    },
+    {
+      "source": "slack",
+      "target": "telegram"
+    },
+    {
+      "source": "snapchat",
+      "target": "tebowing"
+    },
+    {
+      "source": "snapchat",
+      "target": "tiktok"
+    },
+    {
+      "source": "snapchat",
+      "target": "twitch"
+    },
+    {
+      "source": "snapchat",
+      "target": "zoom"
+    },
+    {
+      "source": "spacejam",
+      "target": "yahoo"
+    },
+    {
+      "source": "spotify",
+      "target": "tinkoff"
+    },
+    {
+      "source": "spotify",
+      "target": "twitter-x"
+    },
+    {
+      "source": "spotify",
+      "target": "vk"
+    },
+    {
+      "source": "spotify",
+      "target": "youtube"
+    },
+    {
+      "source": "starlink-spacex",
+      "target": "woman-yelling-at-a-cat"
+    },
+    {
+      "source": "stripe",
+      "target": "tinkoff"
+    },
+    {
+      "source": "tcp-ip-cerf-kahn",
+      "target": "xerox-parc"
+    },
+    {
+      "source": "tcpip",
+      "target": "www"
+    },
+    {
+      "source": "tcpip",
+      "target": "www91"
+    },
+    {
+      "source": "telegram",
+      "target": "vk"
+    },
+    {
+      "source": "telegram",
+      "target": "whatsapp"
+    },
+    {
+      "source": "the-dress",
+      "target": "yanny-or-laurel"
+    },
+    {
+      "source": "this-is-fine",
+      "target": "vine-boom"
+    },
+    {
+      "source": "this-is-fine",
+      "target": "what-does-the-fox-say"
+    },
+    {
+      "source": "threads",
+      "target": "tiktok"
+    },
+    {
+      "source": "threads",
+      "target": "twitter-x"
+    },
+    {
+      "source": "threads-meta",
+      "target": "twitter"
+    },
+    {
+      "source": "threads-meta",
+      "target": "twitter-x"
+    },
+    {
+      "source": "tiktok",
+      "target": "wednesday-dance"
+    },
+    {
+      "source": "tiktok",
+      "target": "youtube"
+    },
+    {
+      "source": "tiktok-bytedance",
+      "target": "youtube"
+    },
+    {
+      "source": "tralalero-tralala",
+      "target": "tung-tung-tung-sahur"
+    },
+    {
+      "source": "twitch",
+      "target": "youtube"
+    },
+    {
+      "source": "twitch",
+      "target": "zoom"
+    },
+    {
+      "source": "twitter",
+      "target": "web2"
+    },
+    {
+      "source": "vk",
+      "target": "yandex"
+    },
+    {
+      "source": "w3c",
+      "target": "www91"
+    },
+    {
+      "source": "w3c",
+      "target": "yahoo"
+    },
+    {
+      "source": "w3c",
+      "target": "yahoo-2"
+    },
+    {
+      "source": "web2",
+      "target": "wiki"
+    },
+    {
+      "source": "web2",
+      "target": "youtube"
+    },
+    {
+      "source": "web2",
+      "target": "yt"
+    },
+    {
+      "source": "wiki",
+      "target": "wikipedia-wikimedia"
+    },
+    {
+      "source": "youtube",
+      "target": "yt"
+    }
+  ]
+}
